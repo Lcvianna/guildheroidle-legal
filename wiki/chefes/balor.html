@@ -1,0 +1,128 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Balor – Wiki Guild Hero Idle</title><meta name="description" content="Supremo do Campeão (5.10)">
+<link rel="icon" href="../img/pet.special.webp"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><style>
+:root{--bg:#0e1016;--panel:#161922;--panel2:#1c2030;--line:#2a2f3e;--line2:#363c4f;--text:#e7e3d9;--muted:#9aa1b0;--gold:#e8b84a;--gold2:#f6d781;--blue:#5aa9ff;--r:12px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(1200px 600px at 75% -10%,rgba(232,184,74,.07),transparent 60%),radial-gradient(900px 500px at 10% 110%,rgba(90,169,255,.06),transparent 60%);pointer-events:none;z-index:-1}
+a{color:var(--gold2);text-decoration:none}a:hover{text-decoration:underline}
+img{image-rendering:auto}.inl{width:26px;height:26px;vertical-align:middle;margin:0 4px}
+.layout{display:grid;grid-template-columns:280px minmax(0,1fr);min-height:100vh}
+/* barra lateral */
+.side{position:sticky;top:0;height:100vh;overflow-y:auto;background:linear-gradient(180deg,#141720,#10131a);border-right:1px solid var(--line);padding:18px 14px 30px;scrollbar-width:thin;scrollbar-color:#2c3242 transparent}
+.brand:hover{text-decoration:none}.brand{display:block;text-align:center;padding:4px 4px 12px}.brand img{width:190px;max-width:100%;filter:drop-shadow(0 6px 14px rgba(0,0,0,.6))}
+.brand small{display:block;color:var(--muted);font-size:11px;letter-spacing:.18em;text-transform:uppercase;margin-top:2px}
+.search{position:relative;margin:6px 2px 14px}.search input{width:100%;background:#0f1218;border:1px solid var(--line);border-radius:10px;padding:9px 12px 9px 34px;color:var(--text);font:inherit;font-size:13.5px;outline:none}
+.search input:focus{border-color:var(--gold)}.search svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);opacity:.55}
+.grp{margin:14px 0 4px;padding:0 8px;font:700 11px/1 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:8px}
+.grp:before{content:"";width:6px;height:6px;background:var(--gold);transform:rotate(45deg);border-radius:1px}
+.nav a{display:flex;align-items:center;gap:11px;padding:7px 8px;border-radius:10px;color:var(--text);font-weight:500;font-size:14px;border:1px solid transparent;position:relative}
+.nav a:hover{background:#1b1f2b;text-decoration:none}
+.nav a.on{background:linear-gradient(90deg,rgba(232,184,74,.16),rgba(232,184,74,.03));border-color:rgba(232,184,74,.25)}
+.nav a.on:before{content:"";position:absolute;left:-14px;top:8px;bottom:8px;width:3px;border-radius:0 3px 3px 0;background:var(--gold)}
+.ico{width:34px;height:34px;flex:none;border-radius:9px;background:#0d1016;border:1px solid var(--line);display:grid;place-items:center;overflow:hidden}
+.ico img{width:28px;height:28px;object-fit:contain}
+.nav .n{margin-left:auto;font-size:11.5px;color:var(--muted);background:#0d1016;border:1px solid var(--line);padding:1px 8px;border-radius:20px}
+.side .foot{margin-top:20px;padding:12px 8px 0;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+/* topo e conteúdo */
+.main{min-width:0}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;padding:12px 28px;background:rgba(14,16,22,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.crumb{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.crumb a{color:var(--muted)}.crumb b{color:var(--text);font-weight:600}.crumb i{font-style:normal;margin:0 7px;opacity:.5}
+.menu-btn{display:none;background:#1b1f2b;border:1px solid var(--line);color:var(--text);border-radius:9px;padding:6px 10px;font:inherit;cursor:pointer}
+.top .site{margin-left:auto;font-size:13px;color:var(--muted);white-space:nowrap}
+.wrap{max-width:1120px;padding:26px 28px 70px}
+.head{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#141824;min-height:150px;display:flex;align-items:flex-end;margin-bottom:26px}
+.head .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.head:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,16,22,.95) 0%,rgba(14,16,22,.7) 45%,rgba(14,16,22,.15) 100%),linear-gradient(0deg,rgba(14,16,22,.7),transparent 60%)}
+.head .in{position:relative;z-index:1;display:flex;gap:18px;align-items:center;padding:26px 28px}
+.head .big{width:76px;height:76px;border-radius:16px;background:rgba(10,12,18,.75);border:1px solid var(--line2);display:grid;place-items:center;flex:none;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.head .big img{width:62px;height:62px;object-fit:contain}
+h1,h2,h3,.disp{font-family:Cinzel,Georgia,serif;letter-spacing:.02em}
+h1{margin:0;font-size:30px;line-height:1.15;color:#fff}
+.head p{margin:6px 0 0;color:#c9c5bb;max-width:620px}
+h2{font-size:20px;color:var(--gold2);margin:34px 0 12px;display:flex;align-items:center;gap:10px}
+h2:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line2),transparent)}
+h3{font-size:16px;color:#f0e6cc;margin:22px 0 8px}
+p,li{color:#d7d3c9}ul{padding-left:20px}li{margin:4px 0}b{color:#fff}
+.d{color:var(--muted);font-size:13px}
+/* tabelas */
+.tw{overflow-x:auto;margin:12px 0;border:1px solid var(--line);border-radius:var(--r);background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:9px 12px;text-align:center;white-space:nowrap;border-bottom:1px solid var(--line)}
+th{background:var(--panel2);color:var(--gold2);font-weight:600;font-size:12.5px;letter-spacing:.02em}
+td:first-child,th:first-child{text-align:left}
+tbody tr:last-child td{border-bottom:0}tbody tr:nth-child(even){background:rgba(255,255,255,.015)}tbody tr:hover{background:rgba(232,184,74,.05)}
+td.wrap,th.wrap{white-space:normal}
+.r{display:inline-block;padding:1px 9px;border-radius:20px;background:color-mix(in srgb,var(--c) 18%,transparent);border:1px solid color-mix(in srgb,var(--c) 55%,transparent);color:var(--c);font-size:12px;font-weight:700;letter-spacing:.01em}
+.cellimg{display:inline-flex;align-items:center;gap:9px}.cellimg img{width:30px;height:30px;object-fit:contain}
+/* blocos */
+.box{background:linear-gradient(135deg,rgba(232,184,74,.10),rgba(232,184,74,.03));border:1px solid rgba(232,184,74,.28);padding:13px 16px;border-radius:var(--r);margin:16px 0;color:#e9dfc4}
+.box b{color:var(--gold2)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.calc{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;margin:12px 0}
+.calc label{margin:0 14px 8px 0;font-size:13.5px;color:var(--muted);display:inline-block}
+.calc select,.calc input{background:#0f1218;border:1px solid var(--line2);color:var(--text);border-radius:8px;padding:6px 8px;font:inherit;font-size:13.5px;margin-left:6px}
+.grid{display:grid;gap:14px}.g2{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}.g3{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}.g4{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+.card{display:block;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:14px;padding:14px;color:var(--text);transition:transform .15s,border-color .15s,box-shadow .15s}
+a.card:hover{transform:translateY(-2px);border-color:rgba(232,184,74,.45);box-shadow:0 10px 28px rgba(0,0,0,.35);text-decoration:none}
+.card .t{font-weight:700;color:#fff;font-size:14.5px}.card .s{color:var(--muted);font-size:12.5px;margin-top:3px;line-height:1.45}
+.card.row{display:flex;gap:13px;align-items:center}.card.row .ico{width:52px;height:52px;border-radius:12px}.card.row .ico img{width:42px;height:42px}
+.pet{text-align:center;padding:12px 10px 14px}.pet .pic{height:112px;display:grid;place-items:center;border-radius:10px;background:radial-gradient(circle at 50% 60%,color-mix(in srgb,var(--c) 22%,transparent),transparent 70%)}
+.pet .pic img{max-width:104px;max-height:104px}
+.pet .t{margin-top:6px}.pet .r{margin-top:6px}
+/* página inicial */
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:20px;margin-bottom:22px}
+.hero .main-card{position:relative;overflow:hidden;border-radius:18px;border:1px solid var(--line);padding:34px 34px 30px;background:linear-gradient(135deg,#1d1a17 0%,#171a24 55%,#131722 100%)}
+.hero .main-card:after{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(232,184,74,.18),transparent 70%)}
+.hero h1{font-size:40px}.hero h1 span{color:var(--gold)}
+.hero p{font-size:16px;color:#cfcabe;max-width:520px}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:10px;font-weight:600;font-size:14px;border:1px solid var(--line2);color:var(--text);background:#1b1f2b}
+.btn img{width:22px;height:22px}.btn.pri{background:linear-gradient(180deg,#f0c55c,#cf9a2c);color:#1a1205;border-color:#f3cf72}
+.btn:hover{text-decoration:none;filter:brightness(1.08)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:24px}
+.stat{background:rgba(10,12,18,.55);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.stat b{display:block;font:700 22px/1.1 Cinzel,Georgia,serif;color:var(--gold2)}.stat span{font-size:12.5px;color:var(--muted)}
+.show{border-radius:18px;border:1px solid var(--line);background:linear-gradient(180deg,#1a1e2b,#121520);overflow:hidden;display:flex;flex-direction:column}
+.show .ttl{padding:12px 16px;font:700 13px Cinzel,serif;letter-spacing:.12em;color:var(--gold2);border-bottom:1px solid var(--line);text-transform:uppercase}
+.show .art{flex:1;display:grid;place-items:end center;background:url(img/bg.webp) center/cover;min-height:240px;position:relative}
+.show .art:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(14,16,22,.9),rgba(14,16,22,.2))}
+.show .art img{position:relative;width:100%;max-width:440px}
+.show .pets{display:flex;gap:6px;padding:10px 12px;justify-content:center;border-top:1px solid var(--line);flex-wrap:wrap}
+.show .pets a{width:44px;height:44px;border-radius:10px;background:#0d1016;border:1px solid var(--line);display:grid;place-items:center}
+.show .pets img{width:38px;height:38px}
+/* ficha (subpáginas) */
+.sheet{display:grid;grid-template-columns:300px minmax(0,1fr);gap:20px;align-items:start}
+.sheet .portrait{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:16px;padding:16px;text-align:center;position:sticky;top:70px}
+.sheet .portrait .pic{height:230px;display:grid;place-items:center;border-radius:12px;background:radial-gradient(circle at 50% 60%,color-mix(in srgb,var(--c) 28%,transparent),transparent 70%)}
+.sheet .portrait .pic img{max-width:210px;max-height:210px}
+.toggle{display:flex;gap:6px;justify-content:center;margin-top:12px}.toggle button{background:#0f1218;border:1px solid var(--line2);color:var(--muted);border-radius:8px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
+.toggle button.on{color:#1a1205;background:var(--gold);border-color:var(--gold)}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin-top:14px;text-align:left;font-size:13.5px}.kv span{color:var(--muted)}
+.pn{display:flex;justify-content:space-between;gap:10px;margin-top:30px}.pn a{flex:1}.pn a:last-child{text-align:right}
+
+.card.hcard{padding:0;overflow:hidden}.card.hcard img{width:100%;aspect-ratio:1;object-fit:cover;display:block;border-bottom:2px solid var(--c)}
+.card.hcard .hb{padding:10px 12px 12px;text-align:center}.card.hcard .r{margin-top:6px}
+.sheet .portrait .pic.hp{height:auto;background:none}.sheet .portrait .pic.hp img{width:100%;max-width:268px;max-height:none;border-radius:12px;border:2px solid var(--c)}
+table.tree td{vertical-align:top}td.lv{font:700 13px Cinzel,serif;color:var(--gold2)}
+.act,.pas{display:flex;gap:10px;align-items:flex-start;text-align:left}.act img{width:46px;height:46px;border-radius:9px;flex:none}.pas img{width:34px;height:34px;border-radius:8px;flex:none}
+.act span,.pas span{display:block;font-size:13px;color:#d7d3c9;line-height:1.45}.act .d{font-size:12px;color:var(--muted)}.pas+.pas{margin-top:8px}.pas i{color:var(--muted);font-style:normal}
+.tag{display:inline-block!important;font-size:11px!important;padding:0 7px;border-radius:10px;background:#2a2f3e;color:var(--gold2)!important;margin-left:4px}
+.wraptxt{white-space:normal;display:inline-block;min-width:240px;max-width:560px}
+footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+@media(max-width:980px){.hero{grid-template-columns:1fr}.sheet{grid-template-columns:minmax(0,1fr)}.sheet .portrait{position:static}}
+@media(max-width:860px){.layout{grid-template-columns:1fr}.side{position:fixed;left:0;top:0;z-index:20;width:290px;transform:translateX(-100%);transition:transform .2s;box-shadow:20px 0 40px rgba(0,0,0,.5)}
+body.open .side{transform:none}.menu-btn{display:inline-block}.wrap{padding:18px 14px 60px}.top{padding:10px 14px}.hero h1{font-size:32px}.stats{grid-template-columns:repeat(2,1fr)}.head .in{padding:20px}h1{font-size:24px}.top .site{display:none}}
+</style></head><body>
+<div class="layout"><aside class="side"><a class="brand" href="../index.html"><img src="../img/logo.webp" alt="Guild Hero Idle"><small>Wiki oficial</small></a>
+<div class="search"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#e7e3d9" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" placeholder="Buscar na wiki…" autocomplete="off"></div>
+<div class="grp">Início</div><div class="nav"><a href="../index.html" data-k="Início "><span class="ico"><img src="../img/ui_house.webp" alt="" loading="lazy"></span>Início</a></div><div class="grp">Heróis</div><div class="nav"><a href="../herois.html" data-k="Heróis classe guerreiro maga cleriga monge arqueira pistoleira assassina encantador lutador habilidade arvore"><span class="ico"><img src="../img/hero_warrior.webp" alt="" loading="lazy"></span>Heróis<span class="n">9</span></a><a href="../itens.html" data-k="Equipamento e atributos item status atributo espada armadura linha extra defesa critico"><span class="ico"><img src="../img/ui_shield.webp" alt="" loading="lazy"></span>Equipamento e atributos<span class="n">9</span></a><a href="../elementos.html" data-k="Elementos fogo gelo raio veneno sombrio sagrado fraqueza"><span class="ico"><img src="../img/essence.fire.webp" alt="" loading="lazy"></span>Elementos<span class="n">7</span></a></div><div class="grp">Itens</div><div class="nav"><a href="../raridades.html" data-k="Raridades "><span class="ico"><img src="../img/ui_star.webp" alt="" loading="lazy"></span>Raridades<span class="n">8</span></a><a href="../ferreiro.html" data-k="Ferreiro e Alquimia crafting sintese alquimia"><span class="ico"><img src="../img/ui_anvil.webp" alt="" loading="lazy"></span>Ferreiro e Alquimia</a><a href="../encantamento.html" data-k="Encantamento "><span class="ico"><img src="../img/ui_wand.webp" alt="" loading="lazy"></span>Encantamento</a></div><div class="grp">Aventura</div><div class="nav"><a href="../baus.html" data-k="Baús e drops baú bau drop chance sorte monstro fase boss calculadora"><span class="ico"><img src="../img/ui_chest.webp" alt="" loading="lazy"></span>Baús e drops<span class="n">4</span></a><a href="../dificuldades.html" data-k="Dificuldades e Chaves regiao chave exp nivel"><span class="ico"><img src="../img/ui_map.webp" alt="" loading="lazy"></span>Dificuldades e Chaves<span class="n">5</span></a><a href="../bestiario.html" data-k="Bestiário inimigo monstro Slime Goblin Morcego Worg Esqueleto Gnoll Vampiro Yeti Banshee Diabrete Kobold"><span class="ico"><img src="../img/enemy.1.2.webp" alt="" loading="lazy"></span>Bestiário<span class="n">40</span></a><a href="../chefes.html" class="on" data-k="Chefes boss chefe troll hidra farao dragao lich balor grifo liora necromante vampiro"><span class="ico"><img src="../img/enemy.4.boss.webp" alt="" loading="lazy"></span>Chefes<span class="n">12</span></a></div><div class="grp">Cidade</div><div class="nav"><a href="../igreja.html" data-k="Igreja deusa moeda oferenda"><span class="ico"><img src="../img/coin.goddess.5.webp" alt="" loading="lazy"></span>Igreja<span class="n">8</span></a><a href="../mascotes.html" data-k="Domador domador pet ovo caixote chocar roleta fenix brilhante"><span class="ico"><img src="../img/ui_paw.webp" alt="" loading="lazy"></span>Domador</a><a href="../guilda.html" data-k="Guilda rank loja missao melhoria"><span class="ico"><img src="../img/ui_moeda_guilda.webp" alt="" loading="lazy"></span>Guilda</a><a href="../mina.html" data-k="Mina jazida mineiro minerio"><span class="ico"><img src="../img/ui_pickaxe.webp" alt="" loading="lazy"></span>Mina<span class="n">11</span></a><a href="../runas.html" data-k="Runas arvore runa ouro"><span class="ico"><img src="../img/ui_rune.webp" alt="" loading="lazy"></span>Runas<span class="n">25</span></a></div><div class="grp">Coleções</div><div class="nav"><a href="../colecao-mascotes.html" data-k="Mascotes pet mascote lista colecao Gatinho Malhado Sapo-Lanterna Filhote Farejador Coelho Relâmpago Tartaruga de Musgo Coruja de Pergaminho Raposa de Brasa São-Bernardinho Mímico Filhote Grifo Filhote Golem de Bolso Filhote de Urso-Coruja Diabrete Chifrudo Cérbero Miniatura Gárgula Cofrinho Serpente Arcana Unicórnio Pônei Fada Fênix Pintinho Gato Alado Celeste Dragão Dourado Filhote Dragão Estelar Bebê Baleia Cósmica Mini Polvo Nebuloso Lobo Astral Qilin Celestial Pégaso Estelar"><span class="ico"><img src="../img/pet.4.1.webp" alt="" loading="lazy"></span>Mascotes<span class="n">28</span></a><a href="../gemas.html" data-k="Gemas gema ataque vida defesa critico"><span class="ico"><img src="../img/gem.atk.8.webp" alt="" loading="lazy"></span>Gemas<span class="n">48</span></a><a href="../materiais.html" data-k="Moedas e materiais essencia fragmento moeda"><span class="ico"><img src="../img/ui_coin.webp" alt="" loading="lazy"></span>Moedas e materiais<span class="n">26</span></a></div><div class="foot">Valores da versão atual (dez/2026). Os percentuais vêm direto das tabelas do jogo.</div></aside>
+<div class="main"><div class="top"><button class="menu-btn" aria-label="Menu">☰</button><div class="crumb"><a href="../index.html">Wiki</a><i>/</i>Aventura<i>/</i><a href="../chefes.html">Chefes</a><i>/</i><b>Balor</b></div><a class="site" href="../../">Site do jogo ↗</a></div>
+<div class="wrap"><div class="head"><img class="bgimg" src="../img/banner_church.webp" alt=""><div class="in"><div class="big"><img src="../img/enemy.supreme.4.webp" alt="" loading="lazy"></div><div><h1>Balor</h1><p>Supremo do Campeão (5.10)</p></div></div></div><div class="sheet"><div class="portrait" style="--c:#ff4d4d"><div class="pic"><img src="../img/enemy.supreme.4.webp" alt="Balor" loading="lazy"></div><div class="kv"><span>Onde</span><div>Supremo do Campeão (5.10)</div><span>Elemento</span><div>Fogo</div><span>Fúria</span><div>aos 30% de vida</div></div></div><div><h2 style="margin-top:0">Habilidades</h2><div class="tw"><table class=""><thead><tr><th>Habilidade</th><th>O que faz</th><th>Recarga</th></tr></thead><tbody><tr><td><b>Chicote Flamejante</b></td><td><span class="wraptxt">Puxa o herói de trás para a frente: 140% do ataque + queimadura</span></td><td>9,3 s</td></tr><tr><td><b>Aura de Fogo</b></td><td><span class="wraptxt">Por 6 s, quem bate nele corpo a corpo queima</span></td><td>12,8 s</td></tr><tr><td><b>Espada do Relâmpago</b></td><td><span class="wraptxt">300% do ataque no herói da frente</span></td><td>11 s</td></tr></tbody></table></div><h2>Fúria: O fogo do abismo cresce!</h2><p>+20% de ataque e explode ao morrer.</p><p class="d">Nos supremos as habilidades de dano e cura usam 80% da força e as recargas são 15% menores (exceto invocações). As recargas acima já estão ajustadas.</p><p>Fraqueza: <b>Gelo</b> (veja <a href="../elementos.html">Elementos</a>).</p></div></div><div class="pn"><a class="card" href="dragao-branco-anciao.html"><div class="s">← Anterior</div><div class="t">Dragão Branco Ancião</div></a><a class="card" href="grifo-anciao.html"><div class="s">Próximo →</div><div class="t">Grifo Ancião</div></a></div>
+<footer>Guild Hero Idle · Wiki oficial. Os valores podem mudar em atualizações; esta wiki é atualizada junto. Dúvidas: guildhero.reports@gmail.com</footer></div></div></div>
+<script>
+document.querySelector('.menu-btn')?.addEventListener('click',()=>document.body.classList.toggle('open'));
+document.querySelector('.main')?.addEventListener('click',e=>{if(document.body.classList.contains('open')&&!e.target.closest('.menu-btn'))document.body.classList.remove('open')});
+const q=document.getElementById('q');if(q)q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+document.querySelectorAll('.nav').forEach(g=>{let any=0;g.querySelectorAll('a').forEach(a=>{const t=(a.dataset.k||a.textContent).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');const ok=!v||t.includes(v);a.style.display=ok?'':'none';any|=ok});g.previousElementSibling.style.display=any?'':'none'})});
+</script></body></html>
