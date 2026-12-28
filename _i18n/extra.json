@@ -124,5 +124,53 @@
   "es": "El lote entero (10 pociones) cuesta el oro de <b>1 carrera</b> de la fase en la que estás (mínimo 500 de oro), barato incluso en el endgame.",
   "ja": "1回分（10個）の費用は、今いるステージの<b>1回分のラン</b>相当のゴールドです（最低500ゴールド）。エンドゲームでも安く作れます。",
   "zh": "整批（10瓶）的价格为当前关卡<b>1次跑图</b>的金币（最低500金币），后期也很便宜。"
+ },
+ "2 Moedas da Guilda": {
+  "en": "2 Guild Coins",
+  "es": "2 Monedas del Gremio",
+  "ja": "ギルドコイン2枚",
+  "zh": "2公会币"
+ },
+ "5 Moedas da Guilda": {
+  "en": "5 Guild Coins",
+  "es": "5 Monedas del Gremio",
+  "ja": "ギルドコイン5枚",
+  "zh": "5公会币"
+ },
+ "5 Moedas do Domador": {
+  "en": "5 Tamer Coins",
+  "es": "5 Monedas del Domador",
+  "ja": "テイマーコイン5枚",
+  "zh": "5驯兽师币"
+ },
+ "Ouro de 3 fases da sua fase atual": {
+  "en": "Gold from 3 stages of your current stage",
+  "es": "Oro de 3 fases de tu fase actual",
+  "ja": "現在のステージ3回分のゴールド",
+  "zh": "当前关卡3次的金币"
+ },
+ "Ouro de 10 fases da sua fase atual": {
+  "en": "Gold from 10 stages of your current stage",
+  "es": "Oro de 10 fases de tu fase actual",
+  "ja": "現在のステージ10回分のゴールド",
+  "zh": "当前关卡10次的金币"
+ },
+ "Ovo tier 3 (Raro)": {
+  "en": "Tier 3 egg (Rare)",
+  "es": "Huevo tier 3 (Raro)",
+  "ja": "ティア3の卵（レア）",
+  "zh": "3阶蛋（稀有）"
+ },
+ "No <b>nível 100</b> (ou quando a Fênix de Gelo nasce) a roleta melhora e vira a <b>Roleta do Domador</b>, com as chances da <a href=\"mascotes.html\">página do Domador</a> (ovos altos e a Pena Brilhante). Ela continua no mesmo lugar, na batalha, e também gira com 25 Moedas do Domador.": {
+  "en": "At <b>level 100</b> (or when the Ice Phoenix hatches) the wheel improves and becomes the <b>Tamer's Wheel</b>, with the chances on the <a href=\"mascotes.html\">Tamer page</a> (high eggs and the Shining Feather). It stays in the same place, in battle, and also spins for 25 Tamer Coins.",
+  "es": "En el <b>nivel 100</b> (o cuando nace la Fénix de Hielo) la ruleta mejora y pasa a ser la <b>Ruleta del Domador</b>, con las probabilidades de la <a href=\"mascotes.html\">página del Domador</a> (huevos altos y la Pluma Brillante). Sigue en el mismo lugar, en la batalla, y también gira con 25 Monedas del Domador.",
+  "ja": "<b>レベル100</b>（または氷のフェニックスが孵ったとき）でルーレットが強化され、<b>テイマーのルーレット</b>になります。確率は<a href=\"mascotes.html\">テイマーのページ</a>のとおり（高ティアの卵とシャイニングの羽根）。場所はバトル画面のままで、テイマーコイン25枚でも回せます。",
+  "zh": "在<b>100级</b>（或冰霜不死鸟孵化时）转盘升级为<b>驯兽师转盘</b>，几率见<a href=\"mascotes.html\">驯兽师页面</a>（高阶蛋和闪光羽毛）。它仍在战斗界面的同一位置，也可以花25驯兽师币转动。"
+ },
+ "Fica na tela de batalha (canto esquerdo) e vira esta versão no <b>nível 100</b> ou quando a Fênix de Gelo nasce. 1 giro grátis a cada 24 h, mais 1 por vídeo por dia, e também gira com <b>25 Moedas do Domador</b>.": {
+  "en": "It's on the battle screen (left side) and turns into this version at <b>level 100</b> or when the Ice Phoenix hatches. 1 free spin every 24 h, plus 1 per video per day, and it also spins for <b>25 Tamer Coins</b>.",
+  "es": "Está en la pantalla de batalla (lado izquierdo) y pasa a esta versión en el <b>nivel 100</b> o cuando nace la Fénix de Hielo. 1 giro gratis cada 24 h, más 1 por video al día, y también gira con <b>25 Monedas del Domador</b>.",
+  "ja": "バトル画面（左側）にあり、<b>レベル100</b>または氷のフェニックスが孵るとこの版になります。24時間ごとに1回無料、さらに1日1回動画で回せ、<b>テイマーコイン25枚</b>でも回せます。",
+  "zh": "位于战斗界面（左侧），在<b>100级</b>或冰霜不死鸟孵化时变为此版本。每24小时免费转1次，每天还可看视频转1次，也可以花<b>25驯兽师币</b>转动。"
  }
 }
