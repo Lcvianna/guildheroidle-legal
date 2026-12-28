@@ -45,6 +45,8 @@ def rule(t,l):
     return None
 MISS=set()
 OVR={'Papel':{'en':'Role','es':'Rol','ja':'役割','zh':'定位'}}
+# Lc 28/12: segmentos novos traduzidos à mão (texto PT exato → idiomas), sem precisar refazer uniq/final.
+if os.path.exists(os.path.join(ROOT,'_i18n','extra.json')): OVR.update(json.load(open(os.path.join(ROOT,'_i18n','extra.json'),encoding='utf-8')))
 def tr_key(k,l):
     if k in OVR: return OVR[k][l],[]
     i=k2id.get(k)
@@ -69,8 +71,12 @@ def add_lang_ui(soup,l,rel):
         t=soup.new_tag('link',rel='alternate',hreflang=HL[code],href='https://guildheroidle.com'+url_for(code,rel).replace('/index.html','/'))
         head.append(t)
     t=soup.new_tag('link',rel='alternate',hreflang='x-default',href='https://guildheroidle.com'+url_for('pt',rel).replace('/index.html','/')); head.append(t)
+    for old in head.find_all('style'):
+        if old.string and '.lang-sel{' in old.string: old.decompose()  # Lc 28/12: rodar de novo não duplica
     st=soup.new_tag('style'); st.string=SEL_CSS; head.append(st)
     top=soup.find('div',class_='top')
+    if top:
+        for old in top.find_all('select',class_='lang-sel'): old.decompose()  # recria com o idioma certo marcado
     if top and not top.find('select',class_='lang-sel'):
         sel=soup.new_tag('select',attrs={'class':'lang-sel','aria-label':'Language','onchange':'location.href=this.value'})
         for code,lab in LABELS:

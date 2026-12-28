@@ -1,0 +1,128 @@
+{
+ "<b>Escolher o estado:</b> no mapa, toque em <b>Estado N ▼</b> para voltar a qualquer estado já salvo, por exemplo para farmar itens e voltar mais forte. Os estados aparecem em abas de 200 em 200.": {
+  "en": "<b>Choosing the state:</b> on the map, tap <b>State N ▼</b> to go back to any state you have already saved, for example to farm items and come back stronger. States are shown in tabs of 200.",
+  "es": "<b>Elegir el estado:</b> en el mapa, toca <b>Estado N ▼</b> para volver a cualquier estado ya salvado, por ejemplo para farmear objetos y volver más fuerte. Los estados aparecen en pestañas de 200 en 200.",
+  "ja": "<b>状態の選択：</b>マップで<b>状態 N ▼</b>をタップすると、救った状態ならどこへでも戻れます。たとえばアイテムをファームして強くなってから戻れます。状態は200ずつのタブで表示されます。",
+  "zh": "<b>选择状态：</b>在地图上点击<b>状态 N ▼</b>，可以回到任何已拯救的状态，例如刷装备变强后再回来。状态按每200个分页显示。"
+ },
+ "A cada 10 estados há um Boss Supremo, e o último estado de cada região tem um chefe próprio.": {
+  "en": "Every 10 states there is a Supreme Boss, and the last state of each region has its own boss.",
+  "es": "Cada 10 estados hay un Jefe Supremo, y el último estado de cada región tiene un jefe propio.",
+  "ja": "10状態ごとに至高のボスが登場し、各地域の最後の状態には専用のボスがいます。",
+  "zh": "每10个状态有一个至高首领，每个区域的最后一个状态有专属首领。"
+ },
+ "A cada <b>200 estados</b> muda a região (1–200 Floresta, 201–400 Pântano, 401–600 Deserto, 601–800 Cinza e Brasa, 801–1000 Geleira), e a cada 25 estados muda a cor do cenário.": {
+  "en": "Every <b>200 states</b> the region changes (1–200 Forest, 201–400 Swamp, 401–600 Desert, 601–800 Ash and Ember, 801–1000 Glacier), and every 25 states the scenery color changes.",
+  "es": "Cada <b>200 estados</b> cambia la región (1–200 Bosque, 201–400 Pantano, 401–600 Desierto, 601–800 Ceniza y Brasa, 801–1000 Glaciar), y cada 25 estados cambia el color del escenario.",
+  "ja": "<b>200状態</b>ごとに地域が変わり（1–200 森、201–400 沼、401–600 砂漠、601–800 灰と残り火、801–1000 氷河）、25状態ごとに背景の色が変わります。",
+  "zh": "每<b>200个状态</b>更换区域（1–200 森林、201–400 沼泽、401–600 沙漠、601–800 灰烬与余火、801–1000 冰川），每25个状态更换场景颜色。"
+ },
+ "A chance e a perda de EXP na falha são as mesmas da melhoria normal.": {
+  "en": "The chance and the EXP lost on a failure are the same as a normal upgrade.",
+  "es": "La probabilidad y la EXP perdida al fallar son las mismas que en la mejora normal.",
+  "ja": "成功率と失敗時のEXP減少は通常の強化と同じです。",
+  "zh": "成功率和失败时损失的经验与普通强化相同。"
+ },
+ "As músicas liberadas entram numa <b>fila</b>: quando uma acaba, toca a próxima.": {
+  "en": "Unlocked songs go into a <b>queue</b>: when one ends, the next one plays.",
+  "es": "Las canciones desbloqueadas entran en una <b>cola</b>: cuando una termina, suena la siguiente.",
+  "ja": "解放した曲は<b>キュー</b>に入り、1曲が終わると次の曲が流れます。",
+  "zh": "解锁的音乐会进入<b>播放队列</b>：一首结束后播放下一首。"
+ },
+ "Cada frasco custa o ouro de <b>2 corridas</b> da fase em que você está (mínimo de 500 de ouro).": {
+  "en": "Each flask costs the gold of <b>2 runs</b> of the stage you are on (minimum 500 gold).",
+  "es": "Cada frasco cuesta el oro de <b>2 carreras</b> de la fase en la que estás (mínimo 500 de oro).",
+  "ja": "1瓶の費用は、今いるステージの<b>2回分のラン</b>で得られるゴールドです（最低500ゴールド）。",
+  "zh": "每瓶花费为当前关卡<b>2次跑图</b>的金币（最低500金币）。"
+ },
+ "Cada frasco leva <b>30 minutos</b>, um de cada vez, com até <b>10</b> na fila. Continua preparando com o jogo fechado.": {
+  "en": "Each flask takes <b>30 minutes</b>, one at a time, with up to <b>10</b> in the queue. It keeps brewing with the game closed.",
+  "es": "Cada frasco tarda <b>30 minutos</b>, uno a la vez, con hasta <b>10</b> en cola. Sigue preparándose con el juego cerrado.",
+  "ja": "1瓶につき<b>30分</b>、1つずつ作られ、キューには最大<b>10</b>個入ります。ゲームを閉じても作り続けます。",
+  "zh": "每瓶需要<b>30分钟</b>，一次一瓶，队列最多<b>10</b>瓶。关闭游戏后也会继续熬制。"
+ },
+ "Caldeirão de poções (Feiticeiro)": {
+  "en": "Potion Cauldron (Sorcerer)",
+  "es": "Caldero de pociones (Hechicero)",
+  "ja": "ポーションの大釜（ソーサラー）",
+  "zh": "药水大锅（术士）"
+ },
+ "Depois de vencer o chefe 5.10 da Lenda, libera o <b>Modo Mundial</b>: <b>1000 estados</b> em sequência, usando as fases da Lenda. Vencer leva ao próximo estado; perder volta <b>5</b>. Os baús não têm Comum nem Incomum.": {
+  "en": "After beating the 5.10 boss on Legend, <b>World Mode</b> unlocks: <b>1000 states</b> in a row, using the Legend stages. Winning takes you to the next state; losing sends you back <b>5</b>. Chests have no Common or Uncommon.",
+  "es": "Tras vencer al jefe 5.10 de Leyenda, se desbloquea el <b>Modo Mundial</b>: <b>1000 estados</b> seguidos, usando las fases de Leyenda. Ganar te lleva al siguiente estado; perder te hace retroceder <b>5</b>. Los cofres no tienen Común ni Poco común.",
+  "ja": "レジェンドの5.10のボスを倒すと<b>ワールドモード</b>が解放されます。レジェンドのステージを使った<b>1000の状態</b>が続きます。勝つと次の状態へ、負けると<b>5</b>つ戻ります。宝箱にコモンとアンコモンは出ません。",
+  "zh": "击败传说难度5.10的首领后解锁<b>世界模式</b>：使用传说关卡的<b>1000个状态</b>依次挑战。获胜进入下一个状态；失败后退<b>5</b>个。宝箱不会出现普通和优秀品质。"
+ },
+ "Em <b>Músicas na fila ▼</b> você marca e desmarca quais tocam. Com nenhuma marcada, toca a música da região.": {
+  "en": "In <b>Songs in the queue ▼</b> you check and uncheck which ones play. With none checked, the region music plays.",
+  "es": "En <b>Canciones en la cola ▼</b> marcas y desmarcas cuáles suenan. Si no hay ninguna marcada, suena la música de la región.",
+  "ja": "<b>再生リストの曲 ▼</b>で流す曲のチェックを付け外しできます。何もチェックしないと地域の音楽が流れます。",
+  "zh": "在<b>播放队列中的音乐 ▼</b>里勾选或取消要播放的音乐。都不勾选时，播放区域音乐。"
+ },
+ "Fragmentos Mágicos nunca são gastos sozinhos.": {
+  "en": "Magic Fragments are never spent automatically.",
+  "es": "Los Fragmentos Mágicos nunca se gastan solos.",
+  "ja": "魔法のかけらが自動で使われることはありません。",
+  "zh": "魔法碎片永远不会被自动消耗。"
+ },
+ "Marque <b>Usar minérios também</b> para gastar minérios depois dos fragmentos (vem desmarcado, porque os minérios servem para outras coisas).": {
+  "en": "Check <b>Use ores too</b> to spend ores after the fragments (it starts unchecked, because ores are used for other things).",
+  "es": "Marca <b>Usar minerales también</b> para gastar minerales después de los fragmentos (viene desmarcado, porque los minerales sirven para otras cosas).",
+  "ja": "<b>鉱石も使う</b>にチェックを入れると、欠片のあとに鉱石も使います（鉱石は他の用途もあるため、最初はオフです）。",
+  "zh": "勾选<b>也使用矿石</b>后，会在碎片之后消耗矿石（默认不勾选，因为矿石还有其他用途）。"
+ },
+ "Músicas ainda não descobertas aparecem como <b>???</b>, com a dica de como liberar.": {
+  "en": "Songs not discovered yet show as <b>???</b>, with a hint on how to unlock them.",
+  "es": "Las canciones aún no descubiertas aparecen como <b>???</b>, con una pista de cómo desbloquearlas.",
+  "ja": "まだ見つけていない曲は<b>???</b>と表示され、解放方法のヒントが出ます。",
+  "zh": "尚未发现的音乐显示为<b>???</b>，并附有解锁提示。"
+ },
+ "Músicas dos chefes (Rádio)": {
+  "en": "Boss songs (Radio)",
+  "es": "Canciones de los jefes (Radio)",
+  "ja": "ボスの曲（ラジオ）",
+  "zh": "首领音乐（电台）"
+ },
+ "Na aba <b>Elemental</b> do Feiticeiro, antes de escolher uma arma, fica o <b>Caldeirão de poções</b>. Ele prepara as essências elementais (os frascos usados para colocar e subir o elemento da arma) com ouro e tempo.": {
+  "en": "In the Sorcerer's <b>Elemental</b> tab, before choosing a weapon, you will find the <b>Potion Cauldron</b>. It brews elemental essences (the flasks used to add and raise a weapon's element) with gold and time.",
+  "es": "En la pestaña <b>Elemental</b> del Hechicero, antes de elegir un arma, está el <b>Caldero de pociones</b>. Prepara esencias elementales (los frascos que se usan para poner y subir el elemento del arma) con oro y tiempo.",
+  "ja": "ソーサラーの<b>エレメンタル</b>タブで、武器を選ぶ前の画面に<b>ポーションの大釜</b>があります。ゴールドと時間を使って、属性エッセンス（武器の属性を付けたり上げたりする瓶）を作ります。",
+  "zh": "在术士的<b>元素</b>页签中，选择武器之前会看到<b>药水大锅</b>。它用金币和时间熬制元素精华（用于给武器附加和提升元素的药瓶）。"
+ },
+ "No cartão do item, a <b>Melhora rápida</b> faz várias tentativas seguidas: escolha <b>1, 5, 10, 25, 50 ou 100</b> tentativas e toque em <b>Melhorar N×</b>. A barra enche sozinha com os seus fragmentos, do mais fraco ao mais forte, e no fim aparece só o resultado: sucessos, falhas e o nível de antes e de agora.": {
+  "en": "On the item card, <b>Quick upgrade</b> makes several attempts in a row: choose <b>1, 5, 10, 25, 50 or 100</b> attempts and tap <b>Upgrade N×</b>. The bar fills by itself with your fragments, from weakest to strongest, and at the end only the result is shown: successes, failures and the level before and after.",
+  "es": "En la tarjeta del objeto, la <b>Mejora rápida</b> hace varios intentos seguidos: elige <b>1, 5, 10, 25, 50 o 100</b> intentos y toca <b>Mejorar N×</b>. La barra se llena sola con tus fragmentos, del más débil al más fuerte, y al final solo aparece el resultado: éxitos, fallos y el nivel de antes y de ahora.",
+  "ja": "アイテムのカードにある<b>クイック強化</b>は、続けて何回も挑戦します。<b>1・5・10・25・50・100</b>回から選んで<b>強化 N×</b>をタップします。欠片が弱いものから順に自動でバーを満たし、最後に結果（成功、失敗、強化前と後のレベル）だけが表示されます。",
+  "zh": "在物品卡片上，<b>快速强化</b>会连续尝试多次：选择<b>1、5、10、25、50或100</b>次，然后点击<b>强化 N×</b>。进度条会用你的碎片从弱到强自动填满，最后只显示结果：成功、失败以及强化前后的等级。"
+ },
+ "O que espera no fim do Mundial é segredo. Descubra jogando.": {
+  "en": "What awaits at the end of the World is a secret. Find out by playing.",
+  "es": "Lo que espera al final del Mundial es un secreto. Descúbrelo jugando.",
+  "ja": "ワールドの最後に何が待つかは秘密です。遊んで確かめましょう。",
+  "zh": "世界模式尽头等待着什么是个秘密。玩了就知道。"
+ },
+ "Os inimigos começam <b>×2,3</b> mais fortes e ganham <b>+0,276%</b> por estado. A partir do estado <b>600</b>, ganham mais <b>+0,18%</b> por estado (cerca de ×1,4 no 800 e ×2 no 1000, além da subida normal).": {
+  "en": "Enemies start <b>×2.3</b> stronger and gain <b>+0,276%</b> per state. From state <b>600</b> on, they gain an extra <b>+0.18%</b> per state (about ×1.4 at 800 and ×2 at 1000, on top of the normal rise).",
+  "es": "Los enemigos empiezan <b>×2,3</b> más fuertes y ganan <b>+0,276%</b> por estado. Desde el estado <b>600</b>, ganan además <b>+0,18%</b> por estado (cerca de ×1,4 en el 800 y ×2 en el 1000, además de la subida normal).",
+  "ja": "敵は最初から<b>×2.3</b>強く、状態ごとに<b>+0,276%</b>強くなります。状態<b>600</b>からは、さらに状態ごとに<b>+0.18%</b>上乗せされます（通常の上昇に加えて、800で約×1.4、1000で約×2）。",
+  "zh": "敌人开始时强<b>×2.3</b>，每个状态增强<b>+0,276%</b>。从状态<b>600</b>起，每个状态再额外增强<b>+0.18%</b>（在正常增长之外，800时约×1.4，1000时约×2）。"
+ },
+ "Para antes se o item chegar ao nível máximo ou se os recursos não bastarem para encher a barra.": {
+  "en": "It stops early if the item reaches the max level or if your resources are not enough to fill the bar.",
+  "es": "Se detiene antes si el objeto llega al nivel máximo o si los recursos no alcanzan para llenar la barra.",
+  "ja": "アイテムが最大レベルに達するか、バーを満たす素材が足りなくなると途中で止まります。",
+  "zh": "如果物品达到最高等级，或资源不足以填满进度条，会提前停止。"
+ },
+ "Vencer o Boss Supremo (5.10) de cada dificuldade libera a música dele no <b>Rádio</b>, em Configurações: Lich no Iniciante, Vampiro no Aventureiro, Dragão Branco no Veterano, Balor no Campeão e Grifo na Lenda. Também há uma música secreta.": {
+  "en": "Beating the Supreme Boss (5.10) of each difficulty unlocks its song in the <b>Radio</b>, in Settings: Lich on Beginner, Vampire on Adventurer, White Dragon on Veteran, Balor on Champion and Griffin on Legend. There is also a secret song.",
+  "es": "Vencer al Jefe Supremo (5.10) de cada dificultad desbloquea su canción en la <b>Radio</b>, en Ajustes: Lich en Principiante, Vampiro en Aventurero, Dragón Blanco en Veterano, Balor en Campeón y Grifo en Leyenda. También hay una canción secreta.",
+  "ja": "各難易度の至高のボス（5.10）を倒すと、設定の<b>ラジオ</b>にそのボスの曲が解放されます。初心者でリッチ、冒険者でヴァンパイア、ベテランで白竜、チャンピオンでバロール、レジェンドでグリフォン。秘密の曲もあります。",
+  "zh": "击败每个难度的至高首领（5.10）会在设置的<b>电台</b>中解锁它的音乐：新手为巫妖，冒险者为吸血鬼，老手为白龙，冠军为炎魔巴洛尔，传说为狮鹫。另外还有一首隐藏音乐。"
+ },
+ "Vídeo: termina na hora o frasco que está no fogo (até 10 vídeos a cada 4 horas).": {
+  "en": "Video: instantly finishes the flask on the fire (up to 10 videos every 4 hours).",
+  "es": "Video: termina al instante el frasco que está en el fuego (hasta 10 videos cada 4 horas).",
+  "ja": "動画：火にかけている瓶をすぐに完成させます（4時間ごとに最大10回）。",
+  "zh": "视频：立即完成正在熬制的药瓶（每4小时最多10次）。"
+ }
+}
