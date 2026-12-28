@@ -29,18 +29,6 @@
   "ja": "解放した曲は<b>キュー</b>に入り、1曲が終わると次の曲が流れます。",
   "zh": "解锁的音乐会进入<b>播放队列</b>：一首结束后播放下一首。"
  },
- "Cada frasco custa o ouro de <b>2 corridas</b> da fase em que você está (mínimo de 500 de ouro).": {
-  "en": "Each flask costs the gold of <b>2 runs</b> of the stage you are on (minimum 500 gold).",
-  "es": "Cada frasco cuesta el oro de <b>2 carreras</b> de la fase en la que estás (mínimo 500 de oro).",
-  "ja": "1瓶の費用は、今いるステージの<b>2回分のラン</b>で得られるゴールドです（最低500ゴールド）。",
-  "zh": "每瓶花费为当前关卡<b>2次跑图</b>的金币（最低500金币）。"
- },
- "Cada frasco leva <b>30 minutos</b>, um de cada vez, com até <b>10</b> na fila. Continua preparando com o jogo fechado.": {
-  "en": "Each flask takes <b>30 minutes</b>, one at a time, with up to <b>10</b> in the queue. It keeps brewing with the game closed.",
-  "es": "Cada frasco tarda <b>30 minutos</b>, uno a la vez, con hasta <b>10</b> en cola. Sigue preparándose con el juego cerrado.",
-  "ja": "1瓶につき<b>30分</b>、1つずつ作られ、キューには最大<b>10</b>個入ります。ゲームを閉じても作り続けます。",
-  "zh": "每瓶需要<b>30分钟</b>，一次一瓶，队列最多<b>10</b>瓶。关闭游戏后也会继续熬制。"
- },
  "Caldeirão de poções (Feiticeiro)": {
   "en": "Potion Cauldron (Sorcerer)",
   "es": "Caldero de pociones (Hechicero)",
@@ -83,12 +71,6 @@
   "ja": "ボスの曲（ラジオ）",
   "zh": "首领音乐（电台）"
  },
- "Na aba <b>Elemental</b> do Feiticeiro, antes de escolher uma arma, fica o <b>Caldeirão de poções</b>. Ele prepara as essências elementais (os frascos usados para colocar e subir o elemento da arma) com ouro e tempo.": {
-  "en": "In the Sorcerer's <b>Elemental</b> tab, before choosing a weapon, you will find the <b>Potion Cauldron</b>. It brews elemental essences (the flasks used to add and raise a weapon's element) with gold and time.",
-  "es": "En la pestaña <b>Elemental</b> del Hechicero, antes de elegir un arma, está el <b>Caldero de pociones</b>. Prepara esencias elementales (los frascos que se usan para poner y subir el elemento del arma) con oro y tiempo.",
-  "ja": "ソーサラーの<b>エレメンタル</b>タブで、武器を選ぶ前の画面に<b>ポーションの大釜</b>があります。ゴールドと時間を使って、属性エッセンス（武器の属性を付けたり上げたりする瓶）を作ります。",
-  "zh": "在术士的<b>元素</b>页签中，选择武器之前会看到<b>药水大锅</b>。它用金币和时间熬制元素精华（用于给武器附加和提升元素的药瓶）。"
- },
  "No cartão do item, a <b>Melhora rápida</b> faz várias tentativas seguidas: escolha <b>1, 5, 10, 25, 50 ou 100</b> tentativas e toque em <b>Melhorar N×</b>. A barra enche sozinha com os seus fragmentos, do mais fraco ao mais forte, e no fim aparece só o resultado: sucessos, falhas e o nível de antes e de agora.": {
   "en": "On the item card, <b>Quick upgrade</b> makes several attempts in a row: choose <b>1, 5, 10, 25, 50 or 100</b> attempts and tap <b>Upgrade N×</b>. The bar fills by itself with your fragments, from weakest to strongest, and at the end only the result is shown: successes, failures and the level before and after.",
   "es": "En la tarjeta del objeto, la <b>Mejora rápida</b> hace varios intentos seguidos: elige <b>1, 5, 10, 25, 50 o 100</b> intentos y toca <b>Mejorar N×</b>. La barra se llena sola con tus fragmentos, del más débil al más fuerte, y al final solo aparece el resultado: éxitos, fallos y el nivel de antes y de ahora.",
@@ -119,10 +101,28 @@
   "ja": "各難易度の至高のボス（5.10）を倒すと、設定の<b>ラジオ</b>にそのボスの曲が解放されます。初心者でリッチ、冒険者でヴァンパイア、ベテランで白竜、チャンピオンでバロール、レジェンドでグリフォン。秘密の曲もあります。",
   "zh": "击败每个难度的至高首领（5.10）会在设置的<b>电台</b>中解锁它的音乐：新手为巫妖，冒险者为吸血鬼，老手为白龙，冠军为炎魔巴洛尔，传说为狮鹫。另外还有一首隐藏音乐。"
  },
- "Vídeo: termina na hora o frasco que está no fogo (até 10 vídeos a cada 4 horas).": {
-  "en": "Video: instantly finishes the flask on the fire (up to 10 videos every 4 hours).",
-  "es": "Video: termina al instante el frasco que está en el fuego (hasta 10 videos cada 4 horas).",
-  "ja": "動画：火にかけている瓶をすぐに完成させます（4時間ごとに最大10回）。",
-  "zh": "视频：立即完成正在熬制的药瓶（每4小时最多10次）。"
+ "Na aba <b>Caldeirão</b> do Feiticeiro, toque no caldeirão e escolha o elemento: ele prepara um lote de <b>10</b> essências elementais (os frascos usados para colocar e subir o elemento da arma) com ouro e tempo.": {
+  "en": "In the Sorcerer's <b>Cauldron</b> tab, tap the cauldron and choose the element: it brews a batch of <b>10</b> elemental essences (the flasks used to add and raise a weapon's element) with gold and time.",
+  "es": "En la pestaña <b>Caldero</b> del Hechicero, toca el caldero y elige el elemento: prepara un lote de <b>10</b> esencias elementales (los frascos que se usan para poner y subir el elemento del arma) con oro y tiempo.",
+  "ja": "ソーサラーの<b>大釜</b>タブで大釜をタップして属性を選ぶと、ゴールドと時間を使って属性エッセンス（武器の属性を付けたり上げたりする瓶）を<b>10</b>個まとめて作ります。",
+  "zh": "在术士的<b>大锅</b>页签中点击大锅并选择元素：它会用金币和时间熬制一批<b>10</b>瓶元素精华（用于给武器附加和提升元素的药瓶）。"
+ },
+ "Cada poção do lote custa o ouro de <b>2 corridas</b> da fase em que você está (mínimo de 500 de ouro por poção).": {
+  "en": "Each potion in the batch costs the gold of <b>2 runs</b> of the stage you are on (minimum 500 gold per potion).",
+  "es": "Cada poción del lote cuesta el oro de <b>2 carreras</b> de la fase en la que estás (mínimo 500 de oro por poción).",
+  "ja": "1回分のポーション1個につき、今いるステージの<b>2回分のラン</b>相当のゴールドがかかります（1個あたり最低500ゴールド）。",
+  "zh": "每批中每瓶的价格为当前关卡<b>2次跑图</b>的金币（每瓶最低500金币）。"
+ },
+ "Cada lote leva <b>5 horas</b>, um lote por vez. Continua fervendo com o jogo fechado.": {
+  "en": "Each batch takes <b>5 hours</b>, one batch at a time. It keeps brewing with the game closed.",
+  "es": "Cada lote tarda <b>5 horas</b>, un lote a la vez. Sigue hirviendo con el juego cerrado.",
+  "ja": "1回分は<b>5時間</b>かかり、一度に1回分だけ作れます。ゲームを閉じても煮込み続けます。",
+  "zh": "每批需要<b>5小时</b>，一次只能熬一批。关闭游戏后也会继续熬制。"
+ },
+ "Vídeo: adianta 30 minutos do lote (até 10 vídeos a cada 4 horas).": {
+  "en": "Video: speeds the batch up by 30 minutes (up to 10 videos every 4 hours).",
+  "es": "Video: adelanta 30 minutos el lote (hasta 10 videos cada 4 horas).",
+  "ja": "動画：30分早く完成します（4時間ごとに最大10回）。",
+  "zh": "视频：本批提前30分钟（每4小时最多10次）。"
  }
 }
