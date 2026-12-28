@@ -107,12 +107,6 @@
   "ja": "ソーサラーの<b>大釜</b>タブで大釜をタップして属性を選ぶと、ゴールドと時間を使って属性エッセンス（武器の属性を付けたり上げたりする瓶）を<b>10</b>個まとめて作ります。",
   "zh": "在术士的<b>大锅</b>页签中点击大锅并选择元素：它会用金币和时间熬制一批<b>10</b>瓶元素精华（用于给武器附加和提升元素的药瓶）。"
  },
- "Cada poção do lote custa o ouro de <b>2 corridas</b> da fase em que você está (mínimo de 500 de ouro por poção).": {
-  "en": "Each potion in the batch costs the gold of <b>2 runs</b> of the stage you are on (minimum 500 gold per potion).",
-  "es": "Cada poción del lote cuesta el oro de <b>2 carreras</b> de la fase en la que estás (mínimo 500 de oro por poción).",
-  "ja": "1回分のポーション1個につき、今いるステージの<b>2回分のラン</b>相当のゴールドがかかります（1個あたり最低500ゴールド）。",
-  "zh": "每批中每瓶的价格为当前关卡<b>2次跑图</b>的金币（每瓶最低500金币）。"
- },
  "Cada lote leva <b>5 horas</b>, um lote por vez. Continua fervendo com o jogo fechado.": {
   "en": "Each batch takes <b>5 hours</b>, one batch at a time. It keeps brewing with the game closed.",
   "es": "Cada lote tarda <b>5 horas</b>, un lote a la vez. Sigue hirviendo con el juego cerrado.",
@@ -124,5 +118,11 @@
   "es": "Video: adelanta 30 minutos el lote (hasta 10 videos cada 4 horas).",
   "ja": "動画：30分早く完成します（4時間ごとに最大10回）。",
   "zh": "视频：本批提前30分钟（每4小时最多10次）。"
+ },
+ "O lote inteiro (10 poções) custa o ouro de <b>1 corrida</b> da fase em que você está (mínimo de 500 de ouro), barato até no endgame.": {
+  "en": "The whole batch (10 potions) costs the gold of <b>1 run</b> of the stage you are on (minimum 500 gold), cheap even in the endgame.",
+  "es": "El lote entero (10 pociones) cuesta el oro de <b>1 carrera</b> de la fase en la que estás (mínimo 500 de oro), barato incluso en el endgame.",
+  "ja": "1回分（10個）の費用は、今いるステージの<b>1回分のラン</b>相当のゴールドです（最低500ゴールド）。エンドゲームでも安く作れます。",
+  "zh": "整批（10瓶）的价格为当前关卡<b>1次跑图</b>的金币（最低500金币），后期也很便宜。"
  }
 }
