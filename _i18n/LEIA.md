@@ -8,3 +8,4 @@ Pasta com "_" no início: o GitHub Pages (Jekyll) não publica.
 - final_*.json: traduções por segmento (índice de uniq.json).
 
 Quando uma página PT mudar, os segmentos novos precisam ser traduzidos e o build rodado de novo.
+- extra.json: traduções feitas à mão para segmentos novos (texto PT exato → en/es/ja/zh). O build usa antes de tudo. Para uma página mudada: rodar translate_page só nela (ver build.py).
