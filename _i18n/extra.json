@@ -172,5 +172,17 @@
   "es": "Está en la pantalla de batalla (lado izquierdo) y pasa a esta versión en el <b>nivel 100</b> o cuando nace la Fénix de Hielo. 1 giro gratis cada 24 h, más 1 por video al día, y también gira con <b>25 Monedas del Domador</b>.",
   "ja": "バトル画面（左側）にあり、<b>レベル100</b>または氷のフェニックスが孵るとこの版になります。24時間ごとに1回無料、さらに1日1回動画で回せ、<b>テイマーコイン25枚</b>でも回せます。",
   "zh": "位于战斗界面（左侧），在<b>100级</b>或冰霜不死鸟孵化时变为此版本。每24小时免费转1次，每天还可看视频转1次，也可以花<b>25驯兽师币</b>转动。"
+ },
+ "Chefe da 4.10 do Campeão": {
+  "en": "Boss of 4.10 on Champion",
+  "es": "Jefe de la 4.10 de Campeón",
+  "ja": "チャンピオンの4.10のボス",
+  "zh": "冠军难度4.10的首领"
+ },
+ "Lich Coroado (4.10 do Campeão)": {
+  "en": "Crowned Lich (Champion 4.10)",
+  "es": "Lich Coronado (4.10 de Campeón)",
+  "ja": "冠のリッチ（チャンピオン4.10）",
+  "zh": "加冕巫妖（冠军4.10）"
  }
 }
