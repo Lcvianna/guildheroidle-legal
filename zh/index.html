@@ -1,37 +1,40 @@
 <!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Guild Hero Idle – 奇幻放置类手机RPG</title><meta name="description" content="组建你的英雄公会，让他们在你忙别的事时自动战斗，并通过装备、符文、宠物等不断成长。支持 Android 和 iOS。">
-<link rel="canonical" href="https://guildheroidle.com/zh/"><link rel="alternate" hreflang="pt-BR" href="https://guildheroidle.com/"><link rel="alternate" hreflang="en" href="https://guildheroidle.com/en/"><link rel="alternate" hreflang="es" href="https://guildheroidle.com/es/"><link rel="alternate" hreflang="zh-CN" href="https://guildheroidle.com/zh/"><link rel="alternate" hreflang="ja" href="https://guildheroidle.com/ja/">
-<meta property="og:title" content="Guild Hero Idle"><meta property="og:description" content="组建你的英雄公会，让他们在你忙别的事时自动战斗，并通过装备、符文、宠物等不断成长。支持 Android 和 iOS。"><meta property="og:image" content="https://guildheroidle.com/wiki/img/logo.webp"><meta property="og:url" content="https://guildheroidle.com/zh/">
+<title>Guild Hero Idle – Android 奇幻放置RPG</title>
+<meta name="description" content="组建英雄公会，让他们自动战斗，用装备、符文和宠物不断变强。Android 版。"><link rel="canonical" href="https://guildheroidle.com/zh/"><link rel="alternate" hreflang="pt-BR" href="https://guildheroidle.com/"><link rel="alternate" hreflang="en" href="https://guildheroidle.com/en/"><link rel="alternate" hreflang="es" href="https://guildheroidle.com/es/"><link rel="alternate" hreflang="zh-CN" href="https://guildheroidle.com/zh/"><link rel="alternate" hreflang="ja" href="https://guildheroidle.com/ja/"><link rel="alternate" hreflang="x-default" href="https://guildheroidle.com/en/">
+<meta property="og:title" content="Guild Hero Idle"><meta property="og:description" content="组建英雄公会，让他们自动战斗，用装备、符文和宠物不断变强。Android 版。"><meta property="og:image" content="https://guildheroidle.com/img/capa.jpg"><meta property="og:url" content="https://guildheroidle.com/zh/">
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Guild Hero Idle","url":"https://guildheroidle.com/","genre":["RPG","Idle"],"gamePlatform":["Android","iOS"],"inLanguage":["pt","en","es","zh","ja"],"description":"组建你的英雄公会，让他们在你忙别的事时自动战斗，并通过装备、符文、宠物等不断成长。支持 Android 和 iOS。"}</script>
-<style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Guild Hero Idle", "url": "https://guildheroidle.com/zh/", "genre": ["RPG", "Idle"], "gamePlatform": ["Android"], "operatingSystem": "Android", "inLanguage": ["pt", "en", "es", "zh", "ja"], "description": "组建英雄公会，让他们自动战斗，用装备、符文和宠物不断变强。Android 版。", "image": "https://guildheroidle.com/img/capa.jpg", "publisher": {"@type": "Organization", "name": "LC Interactive"}}</script><meta name="google-adsense-account" content="ca-pub-6090890277287095"><style>
 :root{--bg:#0e1016;--panel:#161922;--line:#2a2f3d;--gold:#e8c46a;--text:#e9e6df;--dim:#a7a39a}
-*{box-sizing:border-box}body{margin:0;background:var(--bg) radial-gradient(1200px 600px at 50% -10%,#2a2440 0,transparent 70%);color:var(--text);font:16px/1.6 Inter,system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,system-ui,sans-serif}img{max-width:100%;height:auto;display:block}
 a{color:var(--gold);text-decoration:none}a:hover{text-decoration:underline}
-.top{display:flex;justify-content:flex-end;gap:14px;padding:14px 22px;font-size:14px;flex-wrap:wrap}.top a{color:var(--dim)}.top a.on{color:var(--gold);font-weight:600}
-.hero{text-align:center;padding:10px 20px 20px;max-width:980px;margin:0 auto}
-.hero img.logo{width:min(420px,80vw);filter:drop-shadow(0 8px 30px rgba(0,0,0,.6))}
-.tag{font-family:Cinzel,serif;color:var(--gold);font-size:20px;letter-spacing:.04em;margin:6px 0 14px}
-.lead{max-width:760px;margin:0 auto;color:var(--text);font-size:17px}
-.party{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin:26px auto 6px;max-width:900px}
-.party img{width:88px;height:88px;object-fit:cover;border-radius:14px;border:1px solid var(--line);background:var(--panel)}
-.soon{display:inline-block;margin:18px 0 4px;padding:10px 18px;border:1px solid var(--gold);border-radius:999px;color:var(--gold);font-weight:600}
-.btns{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:18px 0}
-.btn{padding:12px 22px;border-radius:12px;background:var(--gold);color:#1b1408;font-weight:700}.btn:hover{text-decoration:none;filter:brightness(1.08)}
-.btn.s{background:var(--panel);color:var(--text);border:1px solid var(--line);font-weight:600}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;max-width:980px;margin:22px auto;padding:0 20px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}.card b{font-family:Cinzel,serif;color:var(--gold);font-size:17px}.card p{margin:6px 0 0;color:var(--dim);font-size:15px}
-footer{text-align:center;color:var(--dim);font-size:13px;padding:26px 20px 40px;border-top:1px solid var(--line);margin-top:20px}footer a{color:var(--dim);margin:0 8px}
+.hero{position:relative;text-align:center;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero:before{content:"";position:absolute;inset:0;background:url(/img/fundo.webp) 50% 45%/cover;filter:brightness(.4);transform:scale(1.02)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,16,22,.35),rgba(14,16,22,.2) 45%,var(--bg))}
+.hero>*{position:relative;z-index:1}
+.top{display:flex;justify-content:flex-end;gap:6px 16px;padding:14px 22px;font-size:14px;flex-wrap:wrap}.top a{color:#d6d2c8;padding:4px 0}.top a.on{color:var(--gold);font-weight:600}
+.in{max-width:820px;margin:0 auto;padding:18px 20px 54px}.in .logo{width:min(430px,80vw);margin:0 auto;filter:drop-shadow(0 8px 30px rgba(0,0,0,.7))}
+.tag{font-family:Cinzel,serif;color:var(--gold);font-size:20px;letter-spacing:.03em;margin:4px 0 14px}.lead{margin:0 auto;font-size:17.5px;max-width:720px}
+.plat{margin:26px 0 4px;font-weight:700;font-size:24px;color:#fff}.plat small{display:block;font-size:14px;font-weight:500;color:#c9c5bb;margin-top:2px}
+.btns{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:22px}.btn{padding:13px 24px;border-radius:12px;background:var(--gold);color:#1b1408;font-weight:700}.btn:hover{text-decoration:none;filter:brightness(1.08)}.btn.s{background:rgba(22,25,34,.85);color:var(--text);border:1px solid #4a5168}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}h2{font-family:Cinzel,serif;font-size:27px;color:#fff;margin:58px 0 18px;line-height:1.25}h3{margin:0 0 6px;font-size:18px;color:var(--gold)}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px}.how p{margin:0;color:#cfcbc1}
+.num{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:38px;padding:22px 0;border-block:1px solid var(--line);text-align:center}.num b{display:block;font:700 30px/1.1 Cinzel,serif;color:var(--gold)}.num span{color:var(--dim);font-size:14px}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.shots figure{margin:0}.shots img{width:100%;border-radius:14px;border:1px solid var(--line)}.shots figcaption{margin-top:10px;color:#cfcbc1;font-size:15px}
+.heroes{display:grid;grid-template-columns:repeat(9,1fr);gap:12px}.heroes a{color:var(--text);font-size:13.5px;text-align:center}.heroes img{width:100%;aspect-ratio:1;object-fit:cover;object-position:top;border-radius:12px;border:1px solid var(--line);margin-bottom:6px}
+.guides{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:0 34px}.guides a{display:block;padding:15px 0;border-top:1px solid var(--line);color:var(--text)}.guides b{display:block;color:#fff}.guides span{color:var(--dim);font-size:14.5px}
+.news{list-style:none;padding:0;margin:0}.news li{padding:13px 0;border-top:1px solid var(--line)}.news time{color:var(--gold);font-size:14px;margin-right:12px}
+.about{display:grid;grid-template-columns:300px 1fr;gap:34px;align-items:center;margin-top:58px}.about img{border-radius:14px}.about h2{margin:0 0 10px}
+footer{text-align:center;color:var(--dim);font-size:14px;padding:28px 20px 44px;border-top:1px solid var(--line);margin-top:62px}footer a{color:var(--dim);margin:0 9px;display:inline-block;padding:4px 0}
+@media(max-width:760px){.shots{grid-template-columns:repeat(3,76%);overflow-x:auto;scroll-snap-type:x mandatory;margin-right:-20px;padding-right:20px}.shots figure{scroll-snap-align:start}.heroes{grid-template-columns:repeat(3,1fr)}.num{grid-template-columns:repeat(2,1fr);gap:20px}.about{grid-template-columns:1fr}.about img{width:220px}h2{margin-top:46px;font-size:24px}}
 </style></head><body>
-<div class="top"><a href="../">Português</a> <a href="../en/">English</a> <a href="../es/">Español</a> <a href="../zh/" class=on>中文</a> <a href="../ja/">日本語</a></div>
-<div class="hero"><img class="logo" src="../wiki/img/logo.webp" alt="Guild Hero Idle">
-<h1 style="position:absolute;left:-9999px">Guild Hero Idle</h1>
-<div class="tag">适用于 Android 和 iOS 的奇幻放置RPG</div><p class="lead">组建最多4名英雄的小队，让他们在地图各处自动战斗，即使关闭游戏也不停歇。回来收集宝箱、锻造装备、附魔武器、孵化宠物，并在高贵骗子公会中提升等级。</p>
-<div class="party"><img src="../wiki/img/hero_warrior.webp" alt="" loading="lazy"><img src="../wiki/img/hero_mage.webp" alt="" loading="lazy"><img src="../wiki/img/hero_archer.webp" alt="" loading="lazy"><img src="../wiki/img/hero_cleric.webp" alt="" loading="lazy"><img src="../wiki/img/hero_fighter.webp" alt="" loading="lazy"><img src="../wiki/img/hero_enchanter.webp" alt="" loading="lazy"><img src="../wiki/img/hero_monk.webp" alt="" loading="lazy"><img src="../wiki/img/hero_gunslinger.webp" alt="" loading="lazy"><img src="../wiki/img/hero_assassin.webp" alt="" loading="lazy"></div>
-<div class="soon">即将登陆 Google Play 和 App Store。</div>
-<div class="btns"><a class="btn" href="wiki/">打开 Wiki</a><a class="btn s" href="privacy.html">隐私政策</a><a class="btn s" href="termos.html">使用条款</a></div>
-<div style="color:var(--dim);font-size:14px">游戏全部指南（葡萄牙语）</div></div>
-<div class="grid"><div class="card"><b>9位英雄</b><p>骑士、法师、弓箭手、牧师、格斗家、附魔师、武僧、枪手和刺客，每位都有技能树。</p></div><div class="card"><b>离线进度</b><p>你不在时，英雄们会继续战斗并获得金币和经验。</p></div><div class="card"><b>完整的城市</b><p>铁匠、炼金师、术士、矿洞、教堂、驯兽师和公会。</p></div><div class="card"><b>44只宠物</b><p>孵化宠物蛋，收集闪光宠物，完成图鉴获得永久加成。</p></div></div>
-<footer>Guild Hero Idle · <a href="privacy.html">隐私政策</a><a href="termos.html">使用条款</a><a href="../excluir-conta.html">删除账号</a><a href="mailto:support.hero@guildheroidle.com">联系我们: support.hero@guildheroidle.com</a></footer>
-</body></html>
+<header class="hero"><nav class="top"><a href="/">Português</a> <a href="/en/">English</a> <a href="/es/">Español</a> <a href="/zh/" class=on>中文</a> <a href="/ja/">日本語</a></nav>
+<div class="in"><h1 style="margin:0"><img class="logo" src="/wiki/img/logo.webp" alt="Guild Hero Idle"></h1><div class="tag">奇幻放置RPG</div><p class="lead">组建最多4名英雄的队伍，即使关闭游戏他们也会自动战斗。回来后打开宝箱、锻造装备、孵化宠物，并提升公会段位。</p>
+<div class="plat">仅限 Android<small>iOS 版即将推出</small></div>
+<div class="btns"><a class="btn" href="/zh/wiki/">打开 Wiki</a></div></div></header>
+<main class="w"><h2>游戏玩法</h2><div class="how"><div><h3>他们战斗，你来决策</h3><p>英雄会自动一关接一关地前进。由你决定队伍成员、站位、技能和装备。</p></div><div><h3>关闭游戏，城市照常运转</h3><p>离开期间，矿工采矿、宠物蛋孵化、大锅熬制。回来只需领取。</p></div><div><h3>概率全部公开</h3><p>每个宝箱、宠物蛋和转盘的概率都以百分比公布在 Wiki 上，随时可查。</p></div></div>
+<div class="num"><div><b>9</b><span>英雄</span></div><div><b>44</b><span>宠物</span></div><div><b>51</b><span>敌人与首领</span></div><div><b>5</b><span>难度</span></div></div>
+<h2>游戏画面</h2><div class="shots"><figure><img src="/img/jogo-chefes.webp" width="540" height="748" alt="拥有专属技能与狂暴的首领" loading="lazy"><figcaption>拥有专属技能与狂暴的首领</figcaption></figure><figure><img src="/img/jogo-regioes.webp" width="540" height="748" alt="从森林到冰川的5个区域" loading="lazy"><figcaption>从森林到冰川的5个区域</figcaption></figure><figure><img src="/img/jogo-quadrinhos.webp" width="540" height="748" alt="以漫画讲述的故事" loading="lazy"><figcaption>以漫画讲述的故事</figcaption></figure></div>
+<h2>9位英雄</h2><div class="heroes"><a href="/zh/wiki/herois/warrior.html"><img src="/wiki/img/hero_warrior.webp" alt="" loading="lazy">战士</a><a href="/zh/wiki/herois/mage.html"><img src="/wiki/img/hero_mage.webp" alt="" loading="lazy">法师</a><a href="/zh/wiki/herois/archer.html"><img src="/wiki/img/hero_archer.webp" alt="" loading="lazy">弓箭手</a><a href="/zh/wiki/herois/cleric.html"><img src="/wiki/img/hero_cleric.webp" alt="" loading="lazy">牧师</a><a href="/zh/wiki/herois/fighter.html"><img src="/wiki/img/hero_fighter.webp" alt="" loading="lazy">格斗家</a><a href="/zh/wiki/herois/enchanter.html"><img src="/wiki/img/hero_enchanter.webp" alt="" loading="lazy">附魔师</a><a href="/zh/wiki/herois/monk.html"><img src="/wiki/img/hero_monk.webp" alt="" loading="lazy">武僧</a><a href="/zh/wiki/herois/gunslinger.html"><img src="/wiki/img/hero_gunslinger.webp" alt="" loading="lazy">枪手</a><a href="/zh/wiki/herois/assassin.html"><img src="/wiki/img/hero_assassin.webp" alt="" loading="lazy">刺客</a></div>
+<section class="about"><img src="/img/guilda.webp" width="760" height="760" alt="" loading="lazy"><div><h2>制作团队</h2><p>Guild Hero Idle 由独立工作室 LC Interactive 制作。如有疑问、建议或问题，请来信。</p><p><a href="mailto:support.hero@guildheroidle.com">support.hero@guildheroidle.com</a></p></div></section></main>
+<footer>Guild Hero Idle · LC Interactive<br><a href="privacy.html">隐私政策</a><a href="termos.html">使用条款</a><a href="../excluir-conta.html">删除账号</a></footer></body></html>
