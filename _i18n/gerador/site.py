@@ -95,7 +95,7 @@ for k,s in S.items():
     if not links:
         fo=B(old,'html.parser').find('footer').select('a'); links=[a['href'] for a in fo if 'mailto' not in a['href']]; ft=[a.get_text() for a in fo if 'mailto' not in a['href']]
     alt=''.join(f'<link rel="alternate" hreflang="{S[x]["lang"]}" href="{SITE}{S[x]["d"]}">' for x,_ in LN)+f'<link rel="alternate" hreflang="x-default" href="{SITE}en/">'
-    ld=json.dumps({"@context":"https://schema.org","@type":"VideoGame","name":"Guild Hero Idle","url":SITE+d,"genre":["RPG","Idle"],"gamePlatform":["Android"],"operatingSystem":"Android","inLanguage":["pt","en","es","zh","ja"],"description":s['desc'],"image":SITE+"img/capa.jpg","publisher":{"@type":"Organization","name":"LC Interactive"}},ensure_ascii=False)
+    ld=json.dumps({"@context":"https://schema.org","@type":"VideoGame","name":"Guild Hero Idle","url":SITE+d,"genre":["RPG","Idle"],"gamePlatform":["Android"],"operatingSystem":"Android","inLanguage":["pt","en","es","zh","ja"],"description":s['desc'],"image":SITE+"img/capa.jpg","publisher":{"@type":"Person","name":"lcvianna"}},ensure_ascii=False)
     h=f'''<!DOCTYPE html><html lang="{s['lang']}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{s['title']}</title>{gv.group(0) if gv else ''}
 <meta name="description" content="{s['desc']}"><link rel="canonical" href="{SITE}{d}">{alt}
