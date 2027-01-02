@@ -1,0 +1,388 @@
+0 First hours: what to do at each stage
+1 What unlocks at each stage, what to spend on first and the mistakes that slow you down most early on.
+2 Guild Hero Idle starts fast: in a short time you go from a single hero to a party, a working city and your first pet. This guide shows the order in which things unlock and what is worth spending on at each point.
+3 Which hero to pick at the start
+4 You pick one free hero among Warrior, Mage, Archer and Brawler. Right after that, the Guild's rescue mission gives you the <b>Cleric</b> for free. So think about the pair, not the lone hero.
+5 <b>Warrior</b>: the safest choice. He holds the front while the Cleric heals. The party rarely dies, but it kills more slowly.
+6 <b>Brawler</b>: similar, a little more fragile and a little more offensive.
+7 <b>Mage</b>: hits groups of enemies, great in regular stages. Without a tank in front, she struggles against bosses.
+8 <b>Archer</b>: the highest sustained damage of the four against a single target. She also needs someone to take the hits.
+9 There is no wrong choice: the other three cost 100 Guild Coins each in the Recruit tab.
+10 What unlocks and when
+11 Moment
+12 What unlocks
+13 What to do first
+14 Start
+15 Guild and battle
+16 Follow the rescue mission. Without the Cleric the map does not advance.
+17 700 gold
+18 Runes
+19 Buy the rune in the center: it gives the 2nd party slot.
+20 Stage 1.3
+21 Blacksmith
+22 Forge a weapon for your highest-damage hero.
+23 Stage 1.5
+24 Armorer
+25 Combine 9 Common items into 1 Uncommon: at this step the chance is 100%.
+26 Stage 1.7
+27 Tamer
+28 Open the shipment and put the egg in the incubator before you leave the game.
+29 Boss 1.10
+30 Church and Mine
+31 Send your first miner right away. The clock runs with the game closed.
+32 Stage 2.2
+33 Alchemist
+34 Turn spare ores into higher tiers.
+35 Stage 2.5
+36 Upgrade and Sorcerer
+37 Spend fragments only on what you will use for a long time.
+38 The first 30 stages are worth more
+39 In the first 30 stages you play, the wait between chests drops to a quarter and the chances rise to 46.67% per monster and 77.78% per stage. The <a href="../dificuldades.html">Boss Key</a> also drops more: 8% per stage, against 5% later. If you can, play this stretch with the game open, because keys do not drop in offline progress.
+40 Common mistakes
+41 <b>Hoarding gold.</b> Runes are never lost and apply to all heroes. Idle gold earns nothing.
+42 <b>Upgrading a Common item.</b> It stops at +2 and will be replaced within minutes.
+43 <b>Keeping the old item.</b> An item far below the hero's level loses strength in its percentage bonuses. Use Equip Best whenever the red dot shows up.
+44 <b>Entering a boss fight without checking the element.</b> The key is spent on entry, win or lose.
+45 How to build a party: roles, numbers and combinations
+46 Damage and toughness of the 9 heroes compared, line-up order and ready-made combinations.
+47 The party holds up to 4 heroes, and each one's place matters. Whoever is on the right stands in front and takes the hits first. Here is what each class really delivers.
+48 Damage and toughness at level 100
+49 The table boils the stats from the <a href="../herois.html">Heroes</a> page down to two numbers. <b>Damage per second</b> is attack × speed, counting crits. <b>Effective HP</b> is how much damage the hero takes before falling, once defense is counted. Values are without gear and without skills.
+50 Hero
+51 Damage per second
+52 Effective HP
+53 Gunslinger
+54 Assassin
+55 Monk
+56 Archer
+57 Mage
+58 Brawler
+59 Warrior
+60 Enchanter
+61 Cleric
+62 The Monk, the Gunslinger and the Assassin have 45% more HP, attack, defense and healing. That is why they sit at the top of both columns.
+63 Among the heroes that need neither videos nor a purchase, the Archer leads in damage and the Warrior leads in toughness.
+64 The Mage looks weaker than the Archer, but this math is against a single target. With several enemies together, her area skills change the result.
+65 The Cleric and the Enchanter deal little damage on purpose. Their value is in what they do for the others.
+66 The recipe that works
+67 <b>One tank</b> in front: Warrior or Brawler. The Monk also works once you have him.
+68 <b>One Cleric.</b> She heals whoever has the least HP and, at level 40, learns to revive an ally.
+69 <b>Two damage dealers</b>, or one damage dealer and the Enchanter.
+70 Ready-made combinations
+71 Goal
+72 Party
+73 Why
+74 Advance through stages
+75 Warrior, Archer, Mage, Cleric
+76 Balanced: holds, heals and clears groups.
+77 Boss that hits everyone
+78 Warrior, Cleric, Enchanter, Archer
+79 Holy Light and Sanctuary heal the whole party.
+80 Farm gold and chests
+81 Mage, Archer, Brawler, Cleric
+82 Quickly clears stages you already master. Monster Chests drop per enemy defeated.
+83 With the Monk unlocked
+84 Monk, Archer, Mage, Cleric
+85 The Monk stands in front and still deals high damage.
+86 Watch whoever stands at the back
+87 Several enemies ignore the line-up. The Vulture, the Kobold and the Specter attack the hero at the back, and the Red Dragon does the same with Swoop. Leaving the Cleric in last place does not guarantee safety: give her pieces with HP and defense, not just healing.
+88 Skill points
+89 Each hero uses only 2 active skills at a time. Pick two and take both to 5 purchases before spreading points. Passives always count, but those in the higher rows give less per purchase. Resetting costs level × 50 gold, so you can experiment without fear.
+90 Runes: what to spend your gold on first
+91 How much each group gives per rune and a buying order for each part of the game.
+92 <a href="../runas.html">Runes</a> apply to the whole account and are never lost. The problem is that there are more than 200 of them, and prices climb fast. The right order speeds up the game a lot.
+93 How the price grows
+94 Each level costs 35% more than the previous one. Taking a rune from 0 to 5 costs, in total, about <b>10.0 times</b> the price of the first level. The last level alone is 33% of that bill. In other words, level 1 of a new rune is almost always a better deal than level 5 of an old one. But a rune only unlocks its neighbor when it is complete, so take to 5 the ones on the way to something important.
+95 How much each rune gives
+96 Effect
+97 Group total
+98 Per complete rune
+99 Gold
+100 Defense
+101 Attack
+102 Offline gold
+103 Offline EXP
+104 Healing
+105 EXP
+106 HP
+107 Attack speed
+108 Suggested order
+109 <b>Party slots.</b> There are 3 unique runes, and each one adds a whole hero. No other purchase comes close.
+110 <b>Gold near the center.</b> It is the group that gives the most per rune, and it pays for the next ones.
+111 <b>Attack and Defense</b> whenever you get stuck on a stage. Attack if the fight drags on; defense and HP if the party falls.
+112 <b>Offline limit and Offline gold</b> if you play only a few times a day. The 4 limit runes add 4 more hours of collecting.
+113 <b>Chest chance and rarity luck</b> once the stages are already easy.
+114 <b>Inventory slots</b> only when the bag fills up before you come back.
+115 <b>Tip:</b> the Boss Key chance rune is relative. +50% on top of 5% gives 7.5%, not 55%. It helps, but it does not come before the party slots.
+116 And in the endgame?
+117 With the tree complete, the Ancestral Runes appear: Fury, Wall and Frenzy. Each ring costs double the previous one. In rings I to IV the price rises 20% per purchase, and in ring V only 8%. That is where gold goes once you are in World Mode.
+118 How to beat the bosses of the 5 regions
+119 Troll, Hydra, Pharaoh, Red Dragon and Lich: how each one threatens you and how to prepare.
+120 Stage .10 of each region is guarded by a boss. It uses skills of its own, goes into a fury at 30% HP and charges one Boss Key per attempt. The full profiles are in <a href="../chefes.html">Bosses</a>. Here is what to do with them.
+121 Before spending the key
+122 No skill takes more than 45% of a hero's max HP at once. A hero at full HP does not die in a single hit: <b>keeping heals up matters more than having a huge HP pool</b>.
+123 Weakness means 150% damage, and hitting a boss with its own element deals only 50%. Swapping the wrong weapon for the right one triples elemental damage.
+124 Each defeat leaves a boss you have not yet beaten 10% weaker next time. Losing does not waste the key.
+125 1.10 · Moss Troll
+126 <b>Element:</b> Physical, no weakness. Ground Slam hits everyone and stuns for 1 second. Regeneration restores 2% of its HP per second for 5 seconds, that is, 10% of the bar per use, and gets 50% stronger during the fury.
+127 <b>How to win:</b> with damage. If its HP stops going down, you lack attack, not defense. Forge a new weapon and keep your strongest skills active.
+128 2.10 · Swamp Hydra
+129 <b>Weakness:</b> Fire. Acid Spit poisons everyone for 6 seconds and removes 20% of their defense. Three Heads hits the 3 heroes in front.
+130 <b>How to win:</b> a Mage with a Fire weapon shines here. Poison resistance on one of the tank's pieces helps a lot. During the fury it recovers 15% of its HP just once: do not panic.
+131 3.10 · Mummy Pharaoh
+132 <b>Weakness:</b> Holy. He summons 2 servants every 18 seconds and curses the strongest hero, who loses half of their attack for 8 seconds.
+133 <b>How to win:</b> do not rely on a single hero. With two damage dealers of similar strength, the curse hurts much less. Area damage clears the servants. A Cleric with a Holy weapon also starts dealing useful damage.
+134 4.10 · Red Dragon
+135 <b>Weakness:</b> Ice. Fire Breath burns everyone for 4 seconds, and Swoop hits the hero at the back for 133% of its attack.
+136 <b>How to win:</b> an Ice weapon and group healing. Give HP and defense to whoever stands last. On Champion, this stage belongs to the Crowned Lich.
+137 5.10 · The supreme boss
+138 The end of each difficulty has a different boss, 15% stronger than a region boss. They have a guide of their own: <a href="chefes-supremos.html">Supreme bosses</a>.
+139 I lost. Now what?
+140 What happened
+141 What is missing
+142 The party died quickly, with the boss almost full
+143 Level and gear. Go back a few stages and replace your oldest pieces.
+144 One hero died and the rest fell right after
+145 Healing or positioning. Check who is in front.
+146 The fight dragged on and its HP kept going back up
+147 Damage. Check your weapon's element.
+148 You came very close
+149 Try again: it comes back 10% weaker.
+150 Supreme bosses: from the Lich to the Elder Griffin
+151 Strategy for the 5.10 boss on each difficulty.
+152 Beating 5.10 unlocks the next difficulty and a song on the Radio. Supreme bosses are 15% stronger than region bosses and recharge skills 15% faster. In exchange, each damage skill uses 80% of its strength.
+153 Difficulty
+154 Boss
+155 Element
+156 Weakness
+157 Beginner
+158 Crowned Lich or Necromancer
+159 Shadow
+160 Holy
+161 Adventurer
+162 Elder Vampire
+163 Physical
+164 none
+165 Veteran
+166 Elder White Dragon
+167 Ice
+168 Fire
+169 Champion
+170 Balor
+171 Legend
+172 Elder Griffin
+173 Lightning
+174 Beginner · Crowned Lich and Necromancer
+175 There is a 50% chance of facing one or the other, but their skills are the same. Necrotic Ray hits the hero with the least HP every 7.6 seconds: that is what brings the party down. The 3 Skeletons arrive every 32 seconds.
+176 It <b>comes back to life once</b> with 30% of its bar. Do not relax when the bar hits zero. Shields and single-target healing protect the ray's target, and Holy weapons shorten both halves of the fight.
+177 Adventurer · Elder Vampire
+178 Drain Blood deals 200% of his attack to the front hero and heals the Vampire for 100% of the damage dealt. During the fury, even basic attacks heal him.
+179 With no weakness to exploit, the answer is to <b>reduce the damage he deals</b>: every point your tank does not take is also a point he does not heal. Defense, Hard Skin and the Warrior's Taunt work on both sides of the equation.
+180 Veteran · Elder White Dragon
+181 Blizzard damages everyone for 6 seconds, and Ice Prison freezes the strongest hero for 3 seconds. During the fury it gains 50% defense.
+182 Use Fire and group healing. Since it gets tougher at the end, save your attack buffs for the last 30% instead of spending them all at the start.
+183 Champion · Balor
+184 Flaming Whip pulls the hero at the back to the front, and Lightning Sword hits whoever is there for 300%. It is the most dangerous combination in the game: a fragile healer can take both blows in a row.
+185 Ice is practically mandatory. During Fire Aura, melee attackers burn themselves, so ranged heroes do better. He also explodes on death: reach the end with HP to spare.
+186 Legend · Elder Griffin
+187 Dive, Snatch and Gale: a stun on everyone, a hero out of the fight for 4 seconds and a slow. During the fury it attacks 40% faster, hits 20% harder and regenerates 0.5% of its HP per second.
+188 It wins by attrition. Two heroes able to keep the party alive, such as the Cleric and the Enchanter, prevent a badly timed Snatch from ending it all. The weapon to bring is Ice.
+189 Beat the Griffin? You earn the egg of the <a href="../mascotes/fenix-de-gelo.html">Ice Phoenix</a>, which fights as a 5th member, and unlock <a href="modo-mundial.html">World Mode</a>.
+190 Gear: what to keep, combine and melt
+191 Level or rarity? How many items each rarity costs in Synthesis and when upgrading pays off.
+192 The bag fills up fast, and deciding what stays is half the game. This math uses the tables from <a href="../itens.html">Equipment</a> and <a href="../ferreiro.html">Blacksmith</a>.
+193 Level or rarity?
+194 Almost always, <b>level</b>. The level factor grows about 70% per step, while rarity adds between 9% and 33% per step. Here is the strength of a weapon compared with a level 1 Common item:
+195 Level
+196 Common
+197 Rare
+198 Legendary
+199 Mythic
+200 Galactic
+201 A level 50 Common is stronger than a level 30 Legendary. A level 40 Legendary narrowly beats a level 50 Common. The rule of thumb: <b>two level steps beat three rarity steps</b>, unless the rarer piece has effects you want.
+202 What it costs to climb through Synthesis
+203 Each attempt takes 9 items, and the chance drops with each rarity. On average, counting failures:
+204 To get 1
+205 Items of the previous rarity
+206 With the Inn at max
+207 Uncommon
+208 Diabolic
+209 Divine
+210 Starting only from Commons, one Legendary takes 1,096 items on average. So let automatic synthesis handle the low rarities and rely on boss chests for the high ones: 14.7% of their gear already comes out Legendary on Beginner.
+211 What to do with each item
+212 Item
+213 Where it goes
+214 Unused Common and Uncommon
+215 Automatic synthesis
+216 Rare below your level
+217 Synthesis, or melt it if you are short on fragments
+218 Legendary or better, even if weak
+219 Keep it in the Wardrobe for the next synthesis
+220 Piece with good extra lines for your class
+221 Lock it: a locked item is never melted
+222 When to upgrade
+223 Each + adds 5% to the main stats. The limit depends on rarity: +2 on Common, +8 on Legendary, +24 on Galactic. Start with the weapon of your highest-damage hero and do not spend on pieces you will drop in the next region. Melting an upgraded item has only a 50% chance of returning half of what you put in.
+224 Gems
+225 Legendary items or better have slots for <a href="../gemas.html">gems</a>. Think before socketing: when removed, a gem breaks 75% of the time. Save high-tier ones for pieces that will last.
+226 Mine: how much each expedition gives
+227 Short, Medium or Long? Where to put miners and when to buy at the Market.
+228 The <a href="../mina.html">Mine</a> works with the game closed, so the best way to use it depends on how many times a day you open the game.
+229 Short, Medium or Long
+230 Output is measured in work hours, but the time you wait is different. At the Iron Mine, with 1 miner and no upgrades:
+231 Expedition
+232 Work hours
+233 You wait
+234 Units
+235 Units per hour of waiting
+236 Short
+237 Medium
+238 Long
+239 Medium and Long give <b>60% more per hour</b> than Short, and tie with each other. So: Medium if you come back during the day, Long before bed. Short is only good for getting the last few ores you need for a forge.
+240 Do not rush to the rare deposits
+241 They are all open from the start, but the Adamantium Rift takes 8 days with the City at level 1 and 7 hours at level 100. Choose the deposit that matches the item level you use now. With a high-level City, the rare ones become almost as fast as Iron.
+242 Miners or upgrades?
+243 Each miner adds 6 units per work hour. The second one doubles production and costs the gold of 40 stages.
+244 The Quantity upgrade gives +10% per level, for all miners.
+245 The Guild Pickaxes give +25% per level and cost Guild Coins. The more miners you have, the more they are worth.
+246 Miners do not speed up the expedition: they only increase the amount.
+247 Make the Market work for you
+248 Each unit collected gives 2 Miner Coins, and each gem gives 6. A Long Iron run with one miner earns 96 coins. At the Market, materials from stages you have already unlocked are 20 times cheaper: a level 20 ore drops from 100 to 5 coins. <b>Never buy without the discount.</b> Advance the stage first.
+249 Gem Grotto
+250 It takes 6 hours at any City level, with 1 gem per miner for each work hour. The type is random, but the tier depends on your highest stage. If you are close to unlocking a new item tier, advance before sending the miners.
+251 Which pet to use at each moment
+252 The best bonuses by goal, real odds per crate and how to complete the album.
+253 Only one pet is active at a time, or two with the Extra Pet Slot. Since swapping is free, the trick is to change according to what you are about to do.
+254 Best by goal
+255 Early
+256 Mid
+257 Late
+258 Clearing stages
+259 Tabby Kitten (+3% attack)
+260 Baby Griffin (+12% attack)
+261 Phoenix Chick (+30% attack)
+262 Earning gold
+263 Sniffer Pup (+5%)
+264 Piggy-Bank Gargoyle (+28%)
+265 Golden Dragon Hatchling (+50%)
+266 Leveling up
+267 Scroll Owl (+9%)
+268 Owlbear Cub (+20%)
+269 Nebula Octopus (+65%)
+270 Surviving bosses
+271 Moss Turtle (+7% defense)
+272 Pocket Golem (+16% defense)
+273 Mini Cosmic Whale (+40% HP)
+274 Crit party
+275 Ember Fox (+4% chance)
+276 Horned Imp (+40% crit damage)
+277 Baby Star Dragon (+82% crit damage)
+278 The shiny version doubles the bonus. A lower-tier shiny usually beats a normal pet of the next tier: a shiny Baby Griffin gives +24% attack.
+279 How long until a good pet
+280 A crate arrives every 5 hours, almost 5 a day. Adding the chance of the egg moving up a tier, 13.8% of crates become a Legendary pet or better. That is about <b>1 in every 7 crates</b>, or a day and a half of collecting. A Galactic comes out of 1 in 775.
+281 Spend coins on what is missing
+282 A repeated pet turns into Tamer Coins, and they buy eggs of any tier you want. Do not spend on the highest tier just because you can: the egg gives one of 5 pets, and the album asks for all 5.
+283 The album lasts forever
+284 Completing the 5 of a tier gives a permanent bonus, even with another pet active. Common gives +3% HP, Rare gives +6% gold and EXP, and Legendary cuts cooldowns by 5%. With all 40, you get another 15% to attack, HP, defense, healing, gold and EXP. Complete the low tiers first: their eggs are cheap.
+285 Eggs in the incubator
+286 A Common egg takes 4 hours and a Galactic one takes 10. Put the long ones in before bed.
+287 Each video cuts 2 hours. Use them on high-tier eggs, where the wait is longer.
+288 The Guild's Heated Incubator cuts up to half the time.
+289 Guild Coins: what to spend on first
+290 Buying order for the Rewards, the real cost of upgrades and what to leave for later.
+291 Guild Coins come from missions, ranks and chest fragments, and they arrive slowly. Spending in the right order makes a big difference. The full price list is in <a href="../guilda.html">Guild</a>.
+292 <b>Recruit a hero (100).</b> As soon as you have a party slot, a new hero is the biggest jump in strength there is.
+293 <b>Arsenal and Wall.</b> +15% damage and +15% defense per level, for all heroes. The first levels are very cheap for what they give.
+294 <b>Artisans' Inn</b>, if you use Synthesis a lot: +1% success per level.
+295 <b>Extra Pet Slot (650).</b> Two active pets, with both bonuses counting.
+296 <b>Double Shipment (800) and Extra Incubator (1,000).</b> They are permanent. The sooner you buy them, the more they return.
+297 The price of combat upgrades
+298 Arsenal, Wall and Clock go up 25% per level. For the Arsenal:
+299 Up to level
+300 Total cost
+301 Damage gained
+302 The first 5 levels cost 410 coins, and the last 5 cost 1,252. Take the Arsenal <b>and</b> the Wall to level 5 before maxing either of them.
+303 Blessings: when to use them
+304 The Blessing of Fortune and the Blessing of Knowledge cost 10 coins and last 30 minutes. Buy them only if you will leave the game open, preferably with 2x on. The daily roulette and shipment also give these blessings for free.
+305 What to leave for later
+306 <b>Expensive Goddess Coins.</b> The Divine one costs 320 and the Galactic one 640: a single item, which you will replace if you are still leveling up.
+307 <b>Guild Shipment (300).</b> It has an 8% chance of an exclusive pet, guaranteed on the 15th. In the worst case, 4,500 coins. You get a free one with each new rank.
+308 <b>Boss Key (25).</b> They drop as you play. Buy one only when it is all you need to move on to the next region.
+309 Rank up without rushing, but without stopping
+310 Rank unlocks Rewards, raises the tier of what you buy and also gives coins. There are always 3 active missions: check the list when you open the game and leave the party on a stage that advances more than one at the same time.
+311 Daily routine and offline progress
+312 A 5-minute plan for people who play little, and what to prepare before leaving.
+313 Guild Hero Idle was made to fit into your day. Heroes fight with the game closed, and almost everything in the city works on its own. What makes the difference is what you leave ready before you go.
+314 What gets ready and when
+315 What
+316 Time
+317 What to do
+318 Daily roulette
+319 24 h after spinning
+320 Spin as soon as it unlocks
+321 Daily shipment
+322 24 h after opening
+323 Open it along with the roulette
+324 Goddess's Blessing
+325 Get the free coin at the Church
+326 Tamer's crate
+327 Open it and put the egg to hatch
+328 Eggs
+329 Swap the egg every time you log in
+330 Mine
+331 2 h 30 to 5 h at Iron
+332 Collect and send again
+333 Cauldron
+334 10 essences per batch
+335 The roulette and the shipment do not pile up: until you open one, the next does not start counting. A day without logging in is one prize less.
+336 Quick visit: 5 minutes
+337 Collect your offline earnings and open the chests.
+338 Use Equip Best on every hero with a red dot.
+339 Collect from the Mine and send a new expedition.
+340 Swap the egg in the incubator and open the crate.
+341 Claim your Guild missions.
+342 Spend your gold on runes.
+343 Before bed
+344 Leave the party on a stage it clears <b>comfortably</b>. A stage that is too hard gives less than an easy one on repeat.
+345 Send a Long run at the Mine and put your slowest egg in the incubator.
+346 Leave room in the bag: melt or store the leftovers.
+347 Spend your keys first. They do not drop offline, so there is no reason to wait for more.
+348 When it pays to keep the game open
+349 In the first 30 stages, because of the faster chests.
+350 With a Blessing active.
+351 When you are short on Boss Keys.
+352 In the <a href="modo-mundial.html">World Mode</a> bosses.
+353 Upgrades for people who play little
+354 The 4 Offline limit runes add up to 4 hours, and the Guild Camp adds 5 minutes per level, up to 24 levels. The Offline gold (+80% in total) and Offline EXP (+60%) runes increase what you gather in that time.
+355 World Mode: how to prepare for the 1000 states
+356 How much enemies grow, where the strong bosses are and how to progress between them.
+357 Beating 5.10 on Legend unlocks World Mode: 1000 states in a row. Winning moves you up one; losing sends you back five. Here the game shifts from "clearing stages" to "growing enough".
+358 How much enemies grow
+359 They start 2.3 times stronger than on Legend and gain 0.276% per state. After 600, they gain another 0.18%. It looks small, but it adds up:
+360 State
+361 Strength compared with Legend
+362 The five walls
+363 Every 200 states there is a much stronger boss. <b>Needing 10 to 20 attempts is normal.</b> Each defeat wears it down, and the wear stays. Between attempts you drop 5 states and climb back while gathering items: this back and forth is part of the plan, not a sign that your party is wrong.
+364 Where strength comes from now
+365 <b>Level 100 items.</b> In World Mode, rarities move up two steps: Common and Uncommon no longer drop.
+366 <b>Unlimited upgrading.</b> Once World Mode unlocks, an item's + has no maximum anymore. Each level beyond the old limit asks for 15% more EXP than the previous one.
+367 <b>Ancestral Runes.</b> This is where your gold goes: +3% attack, +3% defense or +1% speed per level.
+368 <b>Ice Phoenix.</b> It evolves with gold and has no level limit. It takes no damage and adds damage, defense, gold, EXP and chest chance.
+369 <b>Levels above 100.</b> The cap disappears in World Mode.
+370 Stuck? Go back and farm
+371 On the map, tap "State N" to return to any state already saved. Choose one the party clears fast and without losing anyone: many quick wins bring more chests than a few close fights. Climb again once you have replaced 2 or 3 pieces.
+372 Prepare for the next region
+373 States
+374 Region
+375 Most common element
+376 Good weapon
+377 Misty Ancient Forest
+378 The one with the highest attack
+379 Drowned Swamp
+380 Poison
+381 Golden Desert
+382 Physical and Shadow
+383 Ash and Ember Wastes
+384 Glacier of Echoes
+385 Ice and Shadow
+386 Fire or Holy
+387 And at state 1000? That one we are not telling. Someone in the guild has to find out first.

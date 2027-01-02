@@ -1,0 +1,388 @@
+0 Primeras horas: qué hacer en cada fase
+1 Qué se abre en cada fase, en qué orden gastar y los errores que más retrasan al principio.
+2 El comienzo de Guild Hero Idle es rápido: en poco tiempo pasas de un héroe solo a un grupo, una ciudad en marcha y la primera mascota. Esta guía muestra el orden en que se abren las cosas y en qué vale la pena gastar en cada momento.
+3 Qué héroe elegir al inicio
+4 Eliges un héroe gratis entre Guerrero, Maga, Arquera y Luchador. Poco después, la misión de rescate del Gremio te da a la <b>Clériga</b> gratis. Por eso, piensa en la pareja y no en el héroe solo.
+5 <b>Guerrero</b>: la opción más segura. Aguanta delante mientras la Clériga cura. El grupo rara vez muere, pero mata más despacio.
+6 <b>Luchador</b>: parecido, un poco más frágil y un poco más ofensivo.
+7 <b>Maga</b>: golpea a grupos de enemigos, ideal en las fases normales. Sin un tanque delante, sufre contra los jefes.
+8 <b>Arquera</b>: el mayor daño constante de los cuatro contra un solo objetivo. También necesita a alguien que reciba los golpes.
+9 No hay elección equivocada: los otros tres cuestan 100 Monedas del Gremio cada uno en la pestaña Reclutar.
+10 Qué se abre y cuándo
+11 Momento
+12 Qué se abre
+13 Qué hacer primero
+14 Inicio
+15 Gremio y batalla
+16 Sigue la misión de rescate. Sin la Clériga el mapa no avanza.
+17 700 de oro
+18 Runas
+19 Compra la runa del centro: da el 2.º espacio del grupo.
+20 Fase 1.3
+21 Herrero
+22 Forja el arma del héroe que más daño hace.
+23 Fase 1.5
+24 Armero
+25 Junta 9 objetos Comunes en 1 Poco común: en este paso la probabilidad es del 100%.
+26 Fase 1.7
+27 Domador
+28 Abre el envío y pon el huevo en la incubadora antes de salir del juego.
+29 Jefe 1.10
+30 Iglesia y Mina
+31 Envía ya al primer minero. El tiempo corre con el juego cerrado.
+32 Fase 2.2
+33 Alquimista
+34 Sube de tier los minerales repetidos.
+35 Fase 2.5
+36 Mejorar y Hechicero
+37 Gasta fragmentos solo en lo que vayas a usar durante bastante tiempo.
+38 Las 30 primeras fases valen más
+39 En las 30 primeras fases que juegas, la espera entre cofres baja a una cuarta parte y las probabilidades suben al 46,67% por monstruo y al 77,78% por fase. La <a href="../dificuldades.html">Llave del Jefe</a> también cae más: 8% por fase, frente al 5% después. Si puedes, juega este tramo con el juego abierto, porque las llaves no caen en el progreso offline.
+40 Errores comunes
+41 <b>Guardar oro.</b> Las runas no se pierden y valen para todos los héroes. El oro parado no rinde nada.
+42 <b>Mejorar un objeto Común.</b> Se detiene en +2 y lo cambiarás en minutos.
+43 <b>Quedarse con el objeto viejo.</b> Un objeto muy por debajo del nivel del héroe pierde fuerza en los bonos porcentuales. Usa Equipar Mejores siempre que aparezca el punto rojo.
+44 <b>Entrar contra el jefe sin mirar el elemento.</b> La llave se gasta al entrar, ganes o pierdas.
+45 Cómo formar el grupo: papeles, números y combinaciones
+46 Comparación de daño y resistencia de los 9 héroes, orden en la fila y combinaciones listas.
+47 El grupo tiene hasta 4 héroes, y el lugar de cada uno importa. Quien está a la derecha queda delante y recibe los golpes primero. Aquí tienes lo que cada clase ofrece de verdad.
+48 Daño y resistencia en el nivel 100
+49 La tabla resume los atributos de la página de <a href="../herois.html">Héroes</a> en dos números. <b>Daño por segundo</b> es ataque × velocidad, contando los críticos. <b>Vida efectiva</b> es cuánto daño aguanta el héroe después de descontar la defensa. Los valores son sin equipo y sin habilidades.
+50 Héroe
+51 Daño por segundo
+52 Vida efectiva
+53 Pistolera
+54 Asesina
+55 Monje
+56 Arquera
+57 Maga
+58 Luchador
+59 Guerrero
+60 Encantador
+61 Clériga
+62 El Monje, la Pistolera y la Asesina tienen un 45% más de vida, ataque, defensa y cura. Por eso están arriba en las dos columnas.
+63 Entre los héroes que no piden videos ni compra, la Arquera lidera en daño y el Guerrero en resistencia.
+64 La Maga parece ir por detrás de la Arquera, pero la cuenta es contra un solo objetivo. Con varios enemigos juntos, sus habilidades de área cambian el resultado.
+65 La Clériga y el Encantador hacen poco daño a propósito. Su valor está en lo que hacen por los demás.
+66 La receta que funciona
+67 <b>Un tanque</b> delante: Guerrero o Luchador. El Monje también sirve cuando ya lo tengas.
+68 <b>Una Clériga.</b> Cura a quien tiene menos vida y, en el nivel 40, aprende a revivir a un aliado.
+69 <b>Dos de daño</b>, o uno de daño y el Encantador.
+70 Combinaciones listas
+71 Objetivo
+72 Grupo
+73 Por qué
+74 Avanzar fases
+75 Guerrero, Arquera, Maga, Clériga
+76 Equilibrado: aguanta, cura y limpia grupos.
+77 Jefe que golpea a todos
+78 Guerrero, Clériga, Encantador, Arquera
+79 Luz Sagrada y Santuario curan a todo el grupo.
+80 Conseguir oro y cofres
+81 Maga, Arquera, Luchador, Clériga
+82 Supera rápido las fases que ya dominas. El Cofre de Monstruo cae por enemigo derrotado.
+83 Con el Monje desbloqueado
+84 Monje, Arquera, Maga, Clériga
+85 El Monje queda delante y además hace mucho daño.
+86 Cuidado con quien queda atrás
+87 Varios enemigos ignoran la fila. El Buitre, el Kobold y el Espectro atacan al héroe de atrás, y el Dragón Rojo hace lo mismo con Vuelo Rasante. Dejar a la Clériga en el último lugar no garantiza su seguridad: dale piezas con vida y defensa, no solo con cura.
+88 Puntos de habilidad
+89 Cada héroe usa solo 2 habilidades activas a la vez. Elige dos y lleva ambas a 5 compras antes de repartir puntos. Las pasivas siempre cuentan, pero las de las filas más altas rinden menos por compra. Reiniciar cuesta nivel × 50 de oro, así que puedes probar sin miedo.
+90 Runas: en qué orden gastar tu oro
+91 Cuánto rinde cada grupo por runa y un orden de compra para cada etapa del juego.
+92 Las <a href="../runas.html">Runas</a> valen para toda la cuenta y nunca se pierden. El problema es que son más de 200 y el precio sube rápido. El orden correcto acelera mucho el juego.
+93 Cómo crece el precio
+94 Cada nivel cuesta un 35% más que el anterior. Llevar una runa de 0 a 5 cuesta, en total, cerca de <b>10,0 veces</b> el precio del primer nivel. El último nivel por sí solo es el 33% de esa cuenta. Es decir: el nivel 1 de una runa nueva casi siempre compensa más que el nivel 5 de la antigua. Pero una runa solo desbloquea a la vecina cuando está completa, así que sube hasta 5 las que están en el camino de algo importante.
+95 Cuánto rinde cada runa
+96 Efecto
+97 Total del grupo
+98 Por runa completa
+99 Oro
+100 Defensa
+101 Ataque
+102 Oro offline
+103 EXP offline
+104 Cura
+105 EXP
+106 Vida
+107 Velocidad de ataque
+108 Orden sugerido
+109 <b>Espacios en el grupo.</b> Son 3 runas únicas, y cada una suma un héroe entero. Ninguna otra compra se le acerca.
+110 <b>Oro cerca del centro.</b> Es el grupo que más rinde por runa y paga las siguientes.
+111 <b>Ataque y Defensa</b> siempre que te atasques en una fase. Ataque si la pelea se alarga; defensa y vida si el grupo cae.
+112 <b>Límite offline y Oro offline</b> si juegas pocas veces al día. Con las 4 runas de límite, son 4 horas más de recolección.
+113 <b>Probabilidad de los cofres y suerte de rareza</b> cuando las fases ya sean fáciles.
+114 <b>Espacios en el inventario</b> solo cuando la mochila se llene antes de que vuelvas.
+115 <b>Consejo:</b> la runa de Probabilidad de la Llave del Jefe es relativa. +50% sobre 5% da 7,5%, no 55%. Ayuda, pero no va antes que los espacios del grupo.
+116 ¿Y al final del juego?
+117 Con el árbol completo aparecen las Runas Ancestrales: Furia, Muralla y Frenesí. Cada anillo cuesta el doble que el anterior. En los anillos I a IV el precio sube un 20% por compra, y en el anillo V solo un 8%. Ahí va el oro de quien está en el modo Mundial.
+118 Cómo vencer a los jefes de las 5 regiones
+119 Trol, Hidra, Faraón, Dragón Rojo y Lich: el peligro de cada uno y cómo prepararte.
+120 La fase .10 de cada región está guardada por un jefe. Usa habilidades propias, entra en furia con el 30% de vida y cobra una Llave del Jefe por intento. Las fichas completas están en <a href="../chefes.html">Jefes</a>. Aquí va qué hacer con ellas.
+121 Antes de gastar la llave
+122 Ninguna habilidad quita más del 45% de la vida máxima de un héroe de una vez. Quien está con la vida llena no muere de un solo golpe: <b>mantener la cura al día vale más que tener mucha vida</b>.
+123 La debilidad da 150% de daño, y golpear con el mismo elemento del jefe da solo 50%. Cambiar el arma equivocada por la correcta triplica el daño elemental.
+124 Cada derrota deja al jefe que aún no has vencido un 10% más débil en la próxima. Perder no es tirar la llave.
+125 1.10 · Trol de Musgo
+126 <b>Elemento:</b> Físico, sin debilidad. Golpe al Suelo alcanza a todos y aturde durante 1 segundo. Regeneración recupera un 2% de la vida por segundo durante 5 segundos, es decir, un 10% de la barra por uso, y es un 50% más fuerte en la furia.
+127 <b>Cómo vencer:</b> con daño. Si su vida deja de bajar, falta ataque, no defensa. Forja un arma nueva y mantén activas las habilidades más fuertes.
+128 2.10 · Hidra del Pantano
+129 <b>Debilidad:</b> Fuego. Escupitajo Ácido envenena a todos durante 6 segundos y quita un 20% de la defensa. Tres Cabezas golpea a los 3 héroes de delante.
+130 <b>Cómo vencer:</b> la Maga con arma de Fuego brilla aquí. Resistencia a Veneno en una pieza del tanque ayuda bastante. En la furia recupera un 15% de la vida una sola vez: no te asustes.
+131 3.10 · Faraón Momia
+132 <b>Debilidad:</b> Sagrado. Invoca 2 siervos cada 18 segundos y maldice al héroe más fuerte, que pierde la mitad del ataque durante 8 segundos.
+133 <b>Cómo vencer:</b> no dependas de un solo héroe. Con dos héroes de daño parecidos, la maldición pesa mucho menos. El daño de área limpia a los siervos. La Clériga con arma Sagrada también pasa a hacer daño útil.
+134 4.10 · Dragón Rojo
+135 <b>Debilidad:</b> Hielo. Soplo de Fuego quema a todos durante 4 segundos, y Vuelo Rasante golpea al héroe de atrás con el 133% del ataque.
+136 <b>Cómo vencer:</b> arma de Hielo y cura en grupo. Da vida y defensa a quien va último. En Campeón, quien ocupa esta fase es el Lich Coronado.
+137 5.10 · El jefe supremo
+138 El final de cada dificultad tiene un jefe distinto, un 15% más fuerte que un jefe de región. Tienen una guía propia: <a href="chefes-supremos.html">Jefes supremos</a>.
+139 Perdí. ¿Y ahora?
+140 Qué pasó
+141 Qué falta
+142 El grupo murió rápido, con el jefe casi lleno
+143 Nivel y equipo. Retrocede algunas fases y cambia las piezas más antiguas.
+144 Murió un héroe y el resto cayó enseguida
+145 Cura o posición. Revisa quién está delante.
+146 La pelea duró mucho y su vida volvía a subir
+147 Daño. Revisa el elemento del arma.
+148 Faltó muy poco
+149 Inténtalo de nuevo: vuelve un 10% más débil.
+150 Jefes supremos: del Lich al Grifo Anciano
+151 Estrategia para los jefes de la 5.10 en cada dificultad.
+152 Vencer la 5.10 desbloquea la siguiente dificultad y una canción en la Radio. Los supremos son un 15% más fuertes que los jefes de región y recargan habilidades un 15% más rápido. A cambio, cada habilidad de daño usa el 80% de la fuerza.
+153 Dificultad
+154 Jefe
+155 Elemento
+156 Debilidad
+157 Principiante
+158 Lich Coronado o Nigromante
+159 Sombra
+160 Sagrado
+161 Aventurero
+162 Vampiro Anciano
+163 Físico
+164 ninguna
+165 Veterano
+166 Dragón Blanco Anciano
+167 Hielo
+168 Fuego
+169 Campeón
+170 Balor
+171 Leyenda
+172 Grifo Anciano
+173 Rayo
+174 Principiante · Lich Coronado y Nigromante
+175 Hay un 50% de probabilidad de que aparezca uno u otro, pero las habilidades son las mismas. Rayo Necrótico golpea al héroe con menos vida cada 7,6 segundos: es lo que derriba al grupo. Los 3 Esqueletos llegan cada 32 segundos.
+176 <b>Vuelve a la vida una vez</b> con el 30% de la barra. No te relajes cuando llegue a cero. Los escudos y la cura individual protegen al objetivo del rayo, y las armas Sagradas acortan las dos partes de la pelea.
+177 Aventurero · Vampiro Anciano
+178 Drenar Sangre causa el 200% del ataque al héroe de delante y cura al Vampiro el 100% del daño causado. En la furia, hasta los ataques básicos lo curan.
+179 Sin debilidad que explotar, la respuesta es <b>reducir el daño que causa</b>: cada punto menos en tu tanque también es un punto menos de cura para él. Defensa, Piel Dura y la Provocación del Guerrero funcionan en los dos lados de la cuenta.
+180 Veterano · Dragón Blanco Anciano
+181 Ventisca daña a todos durante 6 segundos, y Prisión de Hielo congela al héroe más fuerte durante 3 segundos. En la furia gana un 50% de defensa.
+182 Usa Fuego y cura en grupo. Como se vuelve más duro al final, guarda tus bonos de ataque para el último 30% en lugar de gastarlo todo al principio.
+183 Campeón · Balor
+184 Látigo Llameante arrastra al héroe de atrás hacia delante, y Espada del Relámpago golpea con el 300% a quien esté allí. Es la combinación más peligrosa del juego: un sanador frágil puede recibir los dos golpes seguidos.
+185 El Hielo es obligatorio en la práctica. Durante Aura de Fuego, quien golpea de cerca se quema, así que los héroes a distancia rinden más. También explota al morir: llega al final con vida.
+186 Leyenda · Grifo Anciano
+187 Picada, Arrebatar y Vendaval: aturdimiento a todos, un héroe fuera de la pelea durante 4 segundos y lentitud. En la furia ataca un 40% más rápido, golpea un 20% más fuerte y regenera un 0,5% de la vida por segundo.
+188 Vence por desgaste. Dos héroes capaces de mantener vivo al grupo, como la Clériga y el Encantador, evitan que un Arrebatar en mal momento acabe con todo. El arma es de Hielo.
+189 ¿Venciste al Grifo? Ganas el huevo de la <a href="../mascotes/fenix-de-gelo.html">Fénix de Hielo</a>, que lucha como 5.º miembro, y abres el <a href="modo-mundial.html">modo Mundial</a>.
+190 Equipo: qué guardar, combinar y fundir
+191 ¿Nivel o rareza? Cuántos objetos cuesta cada rareza en la Síntesis y cuándo vale la pena mejorar.
+192 La mochila se llena rápido, y decidir qué se queda es la mitad del juego. Estas cuentas usan las tablas de <a href="../itens.html">Equipo</a> y <a href="../ferreiro.html">Herrero</a>.
+193 ¿Nivel o rareza?
+194 Casi siempre, <b>nivel</b>. El factor de nivel crece cerca de un 70% en cada escalón, mientras que la rareza sube entre un 9% y un 33% por escalón. Mira la fuerza de un arma comparada con un objeto Común de nivel 1:
+195 Nivel
+196 Común
+197 Raro
+198 Legendario
+199 Místico
+200 Galáctico
+201 Un Común de nivel 50 es más fuerte que un Legendario de nivel 30. Un Legendario de nivel 40 supera por poco a un Común de nivel 50. La regla práctica: <b>dos escalones de nivel ganan a tres escalones de rareza</b>, salvo cuando la pieza rara trae efectos que quieres.
+202 Cuánto cuesta subir con la Síntesis
+203 Son 9 objetos por intento, y la probabilidad baja con cada rareza. En promedio, contando los fallos:
+204 Para conseguir 1
+205 Objetos de la rareza anterior
+206 Con la Posada al máximo
+207 Poco común
+208 Diabólico
+209 Divino
+210 Empezando solo con Comunes, un Legendario pide en promedio 1.096 objetos. Por eso, deja que la síntesis automática se ocupe de las rarezas bajas y usa los cofres de jefe para las altas: el 14,7% de su equipo ya sale Legendario en Principiante.
+211 Qué hacer con cada objeto
+212 Objeto
+213 Destino
+214 Común y Poco común sin uso
+215 Síntesis automática
+216 Raro con nivel inferior al tuyo
+217 Síntesis, o fundir si faltan fragmentos
+218 Legendario o mejor, aunque sea débil
+219 Guárdalo en el Armario para la próxima síntesis
+220 Pieza con buenas líneas extra para tu clase
+221 Bloquéala: un objeto bloqueado nunca se funde
+222 Cuándo mejorar
+223 Cada + suma un 5% a los atributos principales. El límite depende de la rareza: +2 en Común, +8 en Legendario, +24 en Galáctico. Empieza por el arma del héroe que más daño hace y no gastes en piezas que dejarás en la próxima región. Fundir un objeto mejorado tiene solo un 50% de probabilidad de devolver la mitad de lo que pusiste.
+224 Gemas
+225 Los objetos Legendarios o mejores tienen espacio para <a href="../gemas.html">gemas</a>. Piénsalo antes de engarzar: al quitarla, la gema se rompe el 75% de las veces. Deja las de tier alto para piezas que vayan a durar.
+226 Mina: cuánto rinde cada expedición
+227 ¿Corta, Media o Larga? Dónde poner a los mineros y cuándo comprar en el Mercado.
+228 La <a href="../mina.html">Mina</a> trabaja con el juego cerrado, así que su mejor uso depende de cuántas veces al día abres el juego.
+229 Corta, Media o Larga
+230 El rendimiento se mide en horas de trabajo, pero el tiempo que esperas es otro. En la Mina de Hierro, con 1 minero y sin mejoras:
+231 Expedición
+232 Horas de trabajo
+233 Esperas
+234 Unidades
+235 Unidades por hora de espera
+236 Corta
+237 Media
+238 Larga
+239 La Media y la Larga rinden un <b>60% más por hora</b> que la Corta, y empatan entre sí. Entonces: Media si vuelves durante el día, Larga antes de dormir. La Corta solo sirve para completar los pocos minerales que faltan para una forja.
+240 No corras hacia los yacimientos raros
+241 Todos están abiertos desde el principio, pero la Grieta de Adamantium tarda 8 días con la Ciudad en el nivel 1 y 7 horas en el nivel 100. Elige el yacimiento del nivel de objeto que usas ahora. Con la Ciudad alta, los raros son casi tan rápidos como el de Hierro.
+242 ¿Mineros o mejoras?
+243 Cada minero suma 6 unidades por hora de trabajo. El segundo duplica la producción y cuesta el oro de 40 fases.
+244 La mejora Cantidad da +10% por nivel, para todos los mineros.
+245 Los Picos del Gremio dan +25% por nivel y cuestan Monedas del Gremio. Cuantos más mineros, más valen.
+246 Los mineros no aceleran la expedición: solo aumentan la cantidad.
+247 Usa el Mercado a tu favor
+248 Cada unidad recolectada da 2 Monedas del Minero, y cada gema da 6. Una Larga de Hierro con un minero rinde 96 monedas. En el Mercado, los materiales de las fases que ya desbloqueaste son 20 veces más baratos: un mineral de nivel 20 baja de 100 a 5 monedas. <b>Nunca compres sin descuento.</b> Avanza la fase primero.
+249 Gruta de las Gemas
+250 Son 6 horas en cualquier nivel de Ciudad, con 1 gema por minero por cada hora de trabajo. El tipo es aleatorio, pero el tier depende de tu fase más alta. Si estás cerca de desbloquear un tier nuevo de objeto, avanza antes de enviar a los mineros.
+251 Qué mascota usar en cada momento
+252 Los mejores bonos por objetivo, probabilidades reales por caja y cómo completar el álbum.
+253 Solo una mascota está activa a la vez, o dos con el Espacio Extra de Mascota. Como el cambio es gratis, el secreto es cambiar según lo que vayas a hacer.
+254 Mejores por objetivo
+255 Inicio
+256 Medio
+257 Final
+258 Pasar de fase
+259 Gatito Atigrado (+3% ataque)
+260 Grifo Bebé (+12% ataque)
+261 Fénix Pollito (+30% ataque)
+262 Juntar oro
+263 Cachorro Rastreador (+5%)
+264 Gárgola Alcancía (+28%)
+265 Dragón Dorado Bebé (+50%)
+266 Subir de nivel
+267 Búho de Pergamino (+9%)
+268 Cría de Oso-Lechuza (+20%)
+269 Pulpo Nebuloso (+65%)
+270 Aguantar al jefe
+271 Tortuga de Musgo (+7% defensa)
+272 Gólem de Bolsillo (+16% defensa)
+273 Mini Ballena Cósmica (+40% vida)
+274 Grupo de crítico
+275 Zorro de Brasa (+4% probabilidad)
+276 Diablillo Cornudo (+40% daño crítico)
+277 Dragón Estelar Bebé (+82% daño crítico)
+278 La versión brillante duplica el bono. Una brillante de tier menor suele superar a una normal del tier siguiente: el Grifo Bebé brillante da +24% de ataque.
+279 Cuánto tiempo hasta una buena mascota
+280 Llega una caja cada 5 horas, casi 5 al día. Sumando la probabilidad de que el huevo suba de tier, el 13,8% de las cajas da una mascota Legendaria o mejor. Es cerca de <b>1 de cada 7 cajas</b>, o un día y medio de recolección. Una Galáctica sale en 1 de cada 775.
+281 Gasta las monedas en lo que falta
+282 Una mascota repetida se convierte en Monedas del Domador, y con ellas compras huevos del tier que quieras. No gastes en el tier más alto solo porque puedes: del huevo sale una de 5 mascotas, y el álbum pide las 5.
+283 El álbum vale para siempre
+284 Completar las 5 de un tier da un bono permanente, incluso con otra mascota activa. El Común da +3% de vida, el Raro da +6% de oro y EXP, y el Legendario quita un 5% de la recarga. Con las 40, son otro 15% en ataque, vida, defensa, cura, oro y EXP. Completa primero los tiers bajos: los huevos son baratos.
+285 Huevos en la incubadora
+286 Un huevo Común tarda 4 horas y uno Galáctico tarda 10. Pon los largos antes de dormir.
+287 Cada video quita 2 horas. Úsalos en los huevos altos, donde la espera es mayor.
+288 La Incubadora Caliente, del Gremio, reduce hasta la mitad del tiempo.
+289 Monedas del Gremio: en qué gastar primero
+290 Orden de compra de los Premios, costo real de las mejoras y qué dejar para después.
+291 Las Monedas del Gremio vienen de misiones, rangos y fragmentos de los cofres, y llegan despacio. Gastar en orden marca una gran diferencia. La lista completa de precios está en <a href="../guilda.html">Gremio</a>.
+292 <b>Reclutar un héroe (100).</b> En cuanto tengas espacio en el grupo, un héroe nuevo es el mayor salto de fuerza que existe.
+293 <b>Arsenal y Muralla.</b> +15% de daño y +15% de defensa por nivel, para todos los héroes. Los primeros niveles son muy baratos para lo que dan.
+294 <b>Posada de los Artesanos</b>, si usas mucho la Síntesis: +1% de éxito por nivel.
+295 <b>Espacio Extra de Mascota (650).</b> Dos mascotas activas, con los dos bonos contando.
+296 <b>Envío Doble (800) e Incubadora Extra (1.000).</b> Son permanentes. Cuanto antes, más rinden.
+297 El precio de las mejoras de combate
+298 Arsenal, Muralla y Reloj suben un 25% por nivel. Para el Arsenal:
+299 Hasta el nivel
+300 Costo total
+301 Daño ganado
+302 Los 5 primeros niveles cuestan 410 monedas, y los 5 últimos, 1.252. Lleva el Arsenal <b>y</b> la Muralla al nivel 5 antes de maximizar uno de ellos.
+303 Bendiciones: cuándo usarlas
+304 La Bendición de la Fortuna y la del Saber cuestan 10 monedas y duran 30 minutos. Cómpralas solo si vas a dejar el juego abierto, y mejor con el 2x activado. La ruleta y la remesa diarias también dan estas bendiciones gratis.
+305 Qué dejar para después
+306 <b>Monedas de la Diosa caras.</b> La Divina cuesta 320 y la Galáctica 640: un solo objeto, que vas a cambiar si todavía estás subiendo de nivel.
+307 <b>Remesa del Gremio (300).</b> Tiene un 8% de probabilidad de una mascota exclusiva, garantizada en la 15.ª. En el peor caso, 4.500 monedas. Ganas una gratis con cada rango nuevo.
+308 <b>Llave del Jefe (25).</b> Caen jugando. Compra solo cuando te falte una para pasar de región.
+309 Sube de rango sin prisa, pero sin parar
+310 El rango desbloquea Premios, aumenta el tier de lo que compras y además da monedas. Hay 3 misiones activas todo el tiempo: revisa la lista al abrir el juego y deja al grupo en la fase que cumple más de una a la vez.
+311 Rutina diaria y progreso offline
+312 Un plan de 5 minutos para quien juega poco y qué preparar antes de salir.
+313 Guild Hero Idle se hizo para caber en tu día. Los héroes luchan con el juego cerrado, y casi todo en la ciudad trabaja solo. Lo que cambia es lo que dejas preparado antes de salir.
+314 Qué está listo y cuándo
+315 Qué
+316 Tiempo
+317 Qué hacer
+318 Ruleta diaria
+319 24 h después de girar
+320 Gira en cuanto se desbloquee
+321 Remesa diaria
+322 24 h después de abrir
+323 Ábrela junto con la ruleta
+324 Bendición de la Diosa
+325 Toma la moneda gratis en la Iglesia
+326 Caja del Domador
+327 Ábrela y pon el huevo a incubar
+328 Huevos
+329 Cambia el huevo cada vez que entres
+330 Mina
+331 2 h 30 a 5 h en Hierro
+332 Recolecta y envía de nuevo
+333 Caldero
+334 10 esencias por lote
+335 La ruleta y la remesa no se acumulan: mientras no abras una, la siguiente no empieza a contar. Un día sin entrar es un premio menos.
+336 Visita rápida: 5 minutos
+337 Recoge la ganancia offline y abre los cofres.
+338 Usa Equipar Mejores en cada héroe con punto rojo.
+339 Recolecta la Mina y envía una expedición nueva.
+340 Cambia el huevo de la incubadora y abre la caja.
+341 Cobra las misiones del Gremio.
+342 Gasta el oro en runas.
+343 Antes de dormir
+344 Deja al grupo en una fase que supere <b>con holgura</b>. Una fase demasiado difícil rinde menos que una fácil y repetida.
+345 Envía la Larga en la Mina y pon el huevo más lento en la incubadora.
+346 Deja espacio en la mochila: funde o guarda lo que sobre.
+347 Gasta las llaves antes. No caen offline, así que no hay motivo para esperar más.
+348 Cuándo vale la pena dejar el juego abierto
+349 En las 30 primeras fases, por los cofres más rápidos.
+350 Con una Bendición activa.
+351 Cuando faltan Llaves del Jefe.
+352 En los jefes del <a href="modo-mundial.html">modo Mundial</a>.
+353 Mejoras para quien juega poco
+354 Las 4 runas de Límite offline suman 4 horas, y el Campamento del Gremio suma 5 minutos por nivel, hasta 24 niveles. Las runas de Oro offline (+80% en total) y EXP offline (+60%) aumentan lo que se junta en ese tiempo.
+355 Modo Mundial: cómo prepararte para los 1000 estados
+356 Cuánto crecen los enemigos, dónde están los jefes fuertes y cómo progresar entre ellos.
+357 Vencer la 5.10 de Leyenda abre el modo Mundial: 1000 estados seguidos. Ganar avanza uno; perder retrocede cinco. Aquí el juego cambia de "pasar de fase" a "crecer lo suficiente".
+358 Cuánto crecen los enemigos
+359 Empiezan 2,3 veces más fuertes que en Leyenda y suben un 0,276% por estado. Después del 600, suben otro 0,18%. Parece poco, pero se acumula:
+360 Estado
+361 Fuerza respecto a Leyenda
+362 Los cinco muros
+363 Cada 200 estados hay un jefe mucho más fuerte. <b>Es normal necesitar de 10 a 20 intentos.</b> Cada derrota lo desgasta, y el desgaste se queda. Entre un intento y otro pierdes 5 estados y recuperas el camino juntando objetos: ese ir y venir es parte del plan, no una señal de que tu grupo esté mal.
+364 De dónde viene la fuerza ahora
+365 <b>Objetos de nivel 100.</b> En el Mundial, las rarezas suben dos escalones: Común y Poco común ya no caen.
+366 <b>Mejora sin límite.</b> Una vez abierto el Mundial, el + del objeto ya no tiene máximo. Cada nivel por encima del límite antiguo pide un 15% más de EXP que el anterior.
+367 <b>Runas Ancestrales.</b> Es el destino del oro: +3% de ataque, +3% de defensa o +1% de velocidad por nivel.
+368 <b>Fénix de Hielo.</b> Evoluciona con oro y sin límite de nivel. No recibe daño y suma daño, defensa, oro, EXP y probabilidad de cofre.
+369 <b>Nivel por encima de 100.</b> El límite desaparece en el Mundial.
+370 ¿Atascado? Vuelve a recolectar
+371 En el mapa, toca "Estado N" para volver a cualquier estado ya salvado. Elige uno que el grupo venza rápido y sin perder a nadie: muchas victorias rápidas dan más cofres que pocas peleas ajustadas. Sube de nuevo cuando cambies 2 o 3 piezas.
+372 Prepárate para la región siguiente
+373 Estados
+374 Región
+375 Elemento más común
+376 Arma buena
+377 Bosque Antiguo Brumoso
+378 La de mayor ataque
+379 Pantano Ahogado
+380 Veneno
+381 Desierto Dorado
+382 Físico y Sombra
+383 Páramos de Ceniza y Brasa
+384 Glaciar de los Ecos
+385 Hielo y Sombra
+386 Fuego o Sagrado
+387 ¿Y en el estado 1000? Eso no lo contamos. Alguien del gremio tiene que descubrirlo primero.
